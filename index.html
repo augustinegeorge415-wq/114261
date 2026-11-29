@@ -1,0 +1,2815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="description" content="Explore India through destination films, state travel guides and stories from fellow travelers.">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("otp-film-theme")==="light"?"light":"dark"}catch{}</script>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Oru Trip Pokam — Explore India Together</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap">
+<style>
+:root{--parchment:#FDF6EC;--parchment-dark:#F5E8D0;--green:#2D5016;--green-light:#3D6B1F;--green-pale:#EAF2E0;--terra:#E07B39;--terra-light:#F09060;--gold:#F5C842;--gold-pale:#FEF3BB;--text:#1A1A1A;--text-mid:#4A4A4A;--text-light:#7A7A7A;--white:#FFF;--shadow:0 4px 24px rgba(45,80,22,.10);--shadow-lg:0 8px 40px rgba(45,80,22,.16);--radius:16px;--radius-sm:10px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:var(--parchment);color:var(--text);overflow-x:hidden}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--parchment-dark)}::-webkit-scrollbar-thumb{background:var(--terra);border-radius:3px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(253,246,236,.95);backdrop-filter:blur(12px);border-bottom:1.5px solid var(--parchment-dark);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:68px;transition:box-shadow .3s}
+nav.scrolled{box-shadow:var(--shadow)}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo-icon{width:38px;height:38px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.nav-logo-text{font-family:'Fraunces',serif;font-weight:800;font-size:1.1rem;color:var(--green);line-height:1.1}
+.nav-logo-text span{display:block;font-size:.5rem;font-family:'Nunito',sans-serif;font-weight:600;color:var(--terra);letter-spacing:2px;text-transform:uppercase}
+.nav-links{display:flex;gap:22px;list-style:none}
+.nav-links a{text-decoration:none;color:var(--text-mid);font-weight:600;font-size:.83rem;transition:color .2s;position:relative;cursor:pointer}
+.nav-links a.active,.nav-links a:hover{color:var(--green)}
+.nav-links a.active::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:var(--terra);border-radius:2px}
+.nav-right{display:flex;align-items:center;gap:10px}
+.nav-cta{background:var(--terra);color:#fff;border:none;padding:8px 18px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.84rem;cursor:pointer;transition:.2s}
+.nav-cta:hover{background:var(--terra-light);transform:translateY(-1px)}
+.nav-login-btn{background:transparent;color:var(--green);border:2px solid var(--green);padding:7px 16px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.84rem;cursor:pointer;transition:.2s}
+.nav-login-btn:hover{background:var(--green);color:#fff}
+.nav-user{display:none;align-items:center;gap:8px}
+.nav-user.show{display:flex}
+.nav-user-avatar{width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;font-family:'Fraunces',serif}
+.nav-user-name{font-size:.84rem;font-weight:700;color:var(--green)}
+.nav-logout{background:none;border:none;color:var(--text-light);font-size:.78rem;cursor:pointer;font-family:'Nunito',sans-serif;text-decoration:underline}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--green);border-radius:2px}
+
+/* HERO */
+#hero{min-height:100vh;padding:100px 5% 60px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#f0e8d8 0%,#e8f2dc 45%,#fdf6ec 100%)}
+.hero-map-bg{position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 900'%3E%3Cpath d='M400 50 Q500 80 550 150 Q620 200 640 280 Q680 350 660 430 Q640 510 600 560 Q580 600 540 640 Q500 680 480 720 Q460 760 400 800 Q340 760 320 720 Q300 680 260 640 Q220 600 200 560 Q160 510 140 430 Q120 350 160 280 Q180 200 250 150 Q300 80 400 50Z' fill='%232D5016'/%3E%3C/svg%3E");background-size:58% auto;background-position:right -5% center;background-repeat:no-repeat}
+.hero-content{position:relative;z-index:2;max-width:640px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold-pale);border:1.5px solid var(--gold);color:var(--green);padding:6px 16px;border-radius:50px;font-size:.76rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:22px;animation:fadeUp .8s ease both}
+.hero-title{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.1;color:var(--green);margin-bottom:16px;animation:fadeUp .8s .1s ease both}
+.hero-title em{font-style:italic;color:var(--terra)}
+.hero-sub{font-size:1.05rem;color:var(--text-mid);line-height:1.7;margin-bottom:34px;max-width:480px;animation:fadeUp .8s .2s ease both}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp .8s .3s ease both}
+.btn-primary{background:var(--green);color:#fff;border:none;padding:13px 28px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.95rem;cursor:pointer;transition:.2s;text-decoration:none;display:inline-block}
+.btn-primary:hover{background:var(--green-light);transform:translateY(-2px);box-shadow:0 6px 20px rgba(45,80,22,.3)}
+.btn-outline{background:transparent;color:var(--green);border:2px solid var(--green);padding:12px 28px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.95rem;cursor:pointer;transition:.2s;text-decoration:none;display:inline-block}
+.btn-outline:hover{background:var(--green);color:#fff;transform:translateY(-2px)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px;animation:fadeUp .8s .4s ease both}
+.hero-tag{background:#fff;border:1.5px solid var(--parchment-dark);color:var(--text-mid);padding:7px 16px;border-radius:50px;font-size:.82rem;font-weight:600;box-shadow:var(--shadow);animation:float 3s ease-in-out infinite}
+.hero-tag:nth-child(2){animation-delay:.5s}.hero-tag:nth-child(3){animation-delay:1s}.hero-tag:nth-child(4){animation-delay:1.5s}.hero-tag:nth-child(5){animation-delay:.8s}.hero-tag:nth-child(6){animation-delay:1.3s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* SECTIONS */
+section{padding:80px 5%}
+.section-header{text-align:center;margin-bottom:48px}
+.section-label{display:inline-block;background:var(--gold-pale);color:var(--green);font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:50px;border:1.5px solid var(--gold);margin-bottom:12px}
+.section-title{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(1.7rem,3.5vw,2.5rem);color:var(--green);line-height:1.2;margin-bottom:12px}
+.section-sub{color:var(--text-mid);font-size:.96rem;max-width:520px;margin:0 auto;line-height:1.7}
+.section-header-row{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:32px;flex-wrap:wrap;gap:16px}
+.section-header-row .section-title{margin-bottom:0;text-align:left}
+
+/* BTNS */
+.add-btn{display:inline-flex;align-items:center;gap:8px;background:var(--terra);color:#fff;border:none;padding:10px 20px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.86rem;cursor:pointer;transition:.2s;white-space:nowrap}
+.add-btn:hover{background:var(--terra-light);transform:translateY(-2px);box-shadow:0 6px 20px rgba(224,123,57,.35)}
+.del-btn{display:inline-flex;align-items:center;gap:5px;background:transparent;color:#c0392b;border:1.5px solid #e8b4b0;padding:6px 13px;border-radius:50px;font-size:.75rem;font-weight:700;font-family:'Nunito',sans-serif;cursor:pointer;transition:.2s;margin-top:10px}
+.del-btn:hover{background:#c0392b;color:#fff;border-color:#c0392b}
+
+/* FEATURES */
+#features{background:var(--green);position:relative;overflow:hidden}
+#features::before{content:'';position:absolute;top:-60px;right:-60px;width:300px;height:300px;background:rgba(245,200,66,.1);border-radius:50%}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.feature-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:32px 24px;transition:.3s}
+.feature-card:hover{background:rgba(255,255,255,.13);transform:translateY(-4px)}
+.feature-icon{font-size:2rem;margin-bottom:14px}
+.feature-card h3{font-family:'Fraunces',serif;font-weight:600;font-size:1.2rem;color:#fff;margin-bottom:8px}
+.feature-card p{color:rgba(255,255,255,.7);font-size:.9rem;line-height:1.6;margin-bottom:18px}
+.feature-card .add-btn{background:var(--gold);color:var(--green)}
+.feature-card .add-btn:hover{background:#f7d466}
+#features .section-label{background:rgba(245,200,66,.18);border-color:var(--gold);color:var(--gold)}
+#features .section-title{color:#fff}
+#features .section-sub{color:rgba(255,255,255,.68)}
+
+/* STATES */
+#states{background:var(--parchment)}
+.states-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:13px}
+.state-card{background:#fff;border:1.5px solid var(--parchment-dark);border-radius:var(--radius-sm);padding:16px 12px;text-align:center;cursor:pointer;transition:.25s;position:relative;overflow:hidden}
+.state-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--green-pale),transparent);opacity:0;transition:.25s}
+.state-card:hover{border-color:var(--green);transform:translateY(-3px);box-shadow:var(--shadow)}
+.state-card:hover::before{opacity:1}
+.state-card:hover .state-add{opacity:1;transform:translateY(0)}
+.state-emoji{font-size:1.5rem;margin-bottom:7px}
+.state-name{font-weight:700;font-size:.85rem;color:var(--green);margin-bottom:2px;position:relative}
+.state-type{font-size:.7rem;color:var(--text-light);position:relative}
+.state-count{font-size:.68rem;color:var(--terra);font-weight:700;margin-top:3px;position:relative}
+.state-add{position:absolute;bottom:0;left:0;right:0;background:var(--green);color:#fff;font-size:.72rem;font-weight:700;padding:6px;opacity:0;transform:translateY(4px);transition:.25s;cursor:pointer;border:none;font-family:'Nunito',sans-serif}
+
+/* STATE SPOTS PANEL */
+.state-spots-panel{background:var(--green-pale);border:1.5px solid var(--green);border-radius:var(--radius);padding:28px;margin-top:28px;display:none}
+.state-spots-panel.open{display:block}
+.state-spots-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px}
+.state-spots-title{font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem;color:var(--green)}
+.close-panel{background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--text-light);transition:.2s}
+.close-panel:hover{color:var(--terra)}
+.spots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.spot-card{background:#fff;border-radius:var(--radius-sm);overflow:hidden;box-shadow:var(--shadow);transition:.25s}
+.spot-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.spot-img{height:140px;background:linear-gradient(135deg,var(--green-pale),var(--gold-pale));display:flex;align-items:center;justify-content:center;font-size:2.2rem;overflow:hidden;position:relative}
+.spot-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.spot-body{padding:14px}
+.spot-cat{display:inline-block;background:var(--gold-pale);color:var(--green);font-size:.66rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:50px;border:1px solid var(--gold);margin-bottom:7px}
+.spot-name{font-family:'Fraunces',serif;font-weight:600;font-size:1rem;color:var(--green);margin-bottom:3px}
+.spot-loc{font-size:.76rem;color:var(--terra);font-weight:600;margin-bottom:5px}
+.spot-desc{font-size:.82rem;color:var(--text-mid);line-height:1.4;margin-bottom:6px}
+.spot-travel{font-size:.76rem;color:var(--text-light);font-style:italic;margin-bottom:6px}
+.spot-by{font-size:.72rem;color:var(--text-light)}
+
+/* GEMS */
+#gems{background:linear-gradient(180deg,var(--parchment-dark) 0%,var(--parchment) 100%)}
+.gems-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.gem-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.3s}
+.gem-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.gem-img{height:170px;background:linear-gradient(135deg,var(--green-pale),var(--gold-pale));display:flex;align-items:center;justify-content:center;font-size:2.8rem;position:relative;overflow:hidden}
+.gem-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.gem-body{padding:18px}
+.gem-cat{display:inline-block;background:var(--gold-pale);color:var(--green);font-size:.68rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:50px;border:1px solid var(--gold);margin-bottom:8px}
+.gem-name{font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem;color:var(--green);margin-bottom:3px}
+.gem-state{font-size:.78rem;color:var(--terra);font-weight:600;margin-bottom:7px}
+.gem-desc{font-size:.84rem;color:var(--text-mid);line-height:1.5;margin-bottom:10px}
+.gem-contrib{font-size:.74rem;color:var(--text-light);display:flex;align-items:center;gap:5px}
+
+/* PARTNERS */
+#partners{background:var(--parchment)}
+.partners-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+.partner-card{background:#fff;border-radius:var(--radius);padding:24px 20px;box-shadow:var(--shadow);transition:.3s;border-top:4px solid var(--terra)}
+.partner-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.partner-avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--terra));display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:#fff;margin-bottom:13px;font-family:'Fraunces',serif;font-weight:800}
+.partner-name{font-family:'Fraunces',serif;font-weight:700;font-size:1.08rem;color:var(--green);margin-bottom:4px}
+.partner-style{display:inline-block;background:var(--green-pale);color:var(--green);font-size:.71rem;font-weight:700;padding:3px 10px;border-radius:50px;margin-bottom:9px}
+.partner-dest{font-size:.82rem;color:var(--terra);font-weight:600;margin-bottom:3px}
+.partner-date{font-size:.76rem;color:var(--text-light);margin-bottom:9px}
+.partner-bio{font-size:.84rem;color:var(--text-mid);line-height:1.5;margin-bottom:12px}
+.connect-btn{background:var(--green);color:#fff;border:none;padding:9px 18px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.82rem;cursor:pointer;transition:.2s;width:100%}
+.connect-btn:hover{background:var(--green-light)}
+
+/* TRIPS */
+#trips{background:var(--green-pale)}
+.trips-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px}
+.trip-card{background:#fff;border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);transition:.3s;border-left:5px solid var(--green)}
+.trip-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.trip-name{font-family:'Fraunces',serif;font-weight:700;font-size:1.1rem;color:var(--green);margin-bottom:7px}
+.trip-dest{font-size:.86rem;color:var(--terra);font-weight:600;margin-bottom:6px}
+.trip-meta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:9px}
+.trip-meta-item{font-size:.76rem;color:var(--text-light)}
+.trip-desc{font-size:.84rem;color:var(--text-mid);line-height:1.5;margin-bottom:10px}
+.trip-contact-row{background:var(--green-pale);border-radius:8px;padding:10px 12px;margin-bottom:10px;font-size:.8rem;color:var(--green)}
+.trip-contact-row span{font-weight:700}
+.trip-map-link{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;color:var(--terra);text-decoration:none;font-weight:600;margin-bottom:10px}
+.trip-map-link:hover{text-decoration:underline}
+.trip-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.trip-open{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:50px}
+.trip-open.yes{background:var(--gold-pale);color:var(--green);border:1px solid var(--gold)}
+.trip-open.no{background:#fee;color:#c00;border:1px solid #fcc}
+.trip-actions{display:flex;gap:8px;flex-wrap:wrap}
+.interested-btn{background:var(--terra);color:#fff;border:none;padding:7px 14px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.78rem;cursor:pointer;transition:.2s}
+.interested-btn:hover{background:var(--terra-light)}
+.contact-partner-btn{background:var(--green);color:#fff;border:none;padding:7px 14px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.78rem;cursor:pointer;transition:.2s}
+.contact-partner-btn:hover{background:var(--green-light)}
+
+/* STORIES */
+#stories{background:var(--parchment)}
+.stories-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px}
+.story-card{background:#fff;border-radius:var(--radius);padding:24px 20px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:.3s}
+.story-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.story-card::before{content:'"';position:absolute;top:-10px;left:14px;font-family:'Fraunces',serif;font-size:4.5rem;color:var(--gold);opacity:.25;line-height:1}
+.story-photo{height:160px;border-radius:10px;overflow:hidden;margin-bottom:14px;background:var(--green-pale);display:flex;align-items:center;justify-content:center;font-size:2rem;position:relative}
+.story-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.story-text{font-size:.92rem;color:var(--text-mid);line-height:1.7;margin-bottom:12px;font-style:italic;position:relative;z-index:1}
+.story-tip{background:var(--gold-pale);border-left:3px solid var(--gold);padding:7px 11px;border-radius:0 8px 8px 0;font-size:.78rem;color:var(--text-mid);margin-bottom:12px}
+.story-author{display:flex;align-items:center;gap:9px}
+.story-avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--terra),var(--gold));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;color:#fff;font-family:'Fraunces',serif;flex-shrink:0}
+.story-author-info strong{display:block;font-size:.84rem;color:var(--green)}
+.story-author-info span{font-size:.74rem;color:var(--terra)}
+
+/* EMPTY */
+.empty-state{grid-column:1/-1;text-align:center;padding:52px 20px;color:var(--text-light)}
+.empty-state .ei{font-size:2.8rem;margin-bottom:10px}
+.empty-state p{font-size:.94rem;margin-bottom:14px}
+
+/* PHOTO UPLOAD */
+.photo-upload-area{border:2px dashed var(--parchment-dark);border-radius:var(--radius-sm);padding:20px;text-align:center;cursor:pointer;transition:.2s;position:relative;background:var(--white)}
+.photo-upload-area:hover{border-color:var(--green);background:var(--green-pale)}
+.photo-upload-area input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.photo-preview{width:100%;height:140px;object-fit:cover;border-radius:8px;margin-top:10px;display:none}
+.upload-icon{font-size:1.8rem;margin-bottom:6px}
+.upload-text{font-size:.82rem;color:var(--text-light);font-weight:600}
+.upload-progress{font-size:.78rem;color:var(--green);font-weight:700;margin-top:6px;display:none}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(26,26,26,.65);z-index:2000;display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(5px)}
+.modal-overlay.open{display:flex}
+.modal{background:var(--parchment);border-radius:var(--radius);padding:32px;width:100%;max-width:520px;max-height:92vh;overflow-y:auto;position:relative;animation:mIn .3s ease}
+.modal.wide{max-width:580px}
+@keyframes mIn{from{opacity:0;transform:translateY(28px) scale(.96)}to{opacity:1;transform:none}}
+.modal-close{position:absolute;top:13px;right:13px;background:var(--parchment-dark);border:none;width:30px;height:30px;border-radius:50%;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s}
+.modal-close:hover{background:var(--terra);color:#fff}
+.modal-title{font-family:'Fraunces',serif;font-weight:800;font-size:1.4rem;color:var(--green);margin-bottom:4px}
+.modal-sub{font-size:.82rem;color:var(--text-light);margin-bottom:20px}
+.form-group{margin-bottom:15px}
+.form-group label{display:block;font-weight:700;font-size:.81rem;color:var(--green);margin-bottom:5px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:10px 13px;border:1.5px solid var(--parchment-dark);border-radius:var(--radius-sm);font-family:'Nunito',sans-serif;font-size:.88rem;background:#fff;color:var(--text);transition:.2s;outline:none}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(45,80,22,.1)}
+.form-group input.err,.form-group textarea.err,.form-group select.err{border-color:#d00;box-shadow:0 0 0 3px rgba(220,0,0,.08)}
+.form-group textarea{resize:vertical;min-height:80px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.submit-btn{width:100%;background:var(--green);color:#fff;border:none;padding:12px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.96rem;cursor:pointer;transition:.2s;margin-top:4px}
+.submit-btn:hover{background:var(--green-light)}
+.submit-btn:disabled{opacity:.6;cursor:not-allowed}
+.divider{text-align:center;color:var(--text-light);font-size:.8rem;margin:14px 0;position:relative}
+.divider::before,.divider::after{content:'';position:absolute;top:50%;width:42%;height:1px;background:var(--parchment-dark)}
+.divider::before{left:0}.divider::after{right:0}
+.auth-switch{text-align:center;font-size:.83rem;color:var(--text-mid);margin-top:14px}
+.auth-switch a{color:var(--terra);font-weight:700;cursor:pointer;text-decoration:underline}
+.contact-info-box{background:var(--green-pale);border:1.5px solid var(--green);border-radius:10px;padding:14px;margin-bottom:14px}
+.contact-info-box p{font-size:.82rem;color:var(--green);font-weight:600;margin-bottom:10px}
+
+/* FOOTER */
+footer{background:var(--green);color:rgba(255,255,255,.82);padding:56px 5% 26px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px;margin-bottom:32px}
+.footer-brand-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.footer-brand-text{font-family:'Fraunces',serif;font-weight:800;font-size:1.05rem;color:#fff;line-height:1.1}
+.footer-brand-text span{display:block;font-size:.48rem;font-family:'Nunito',sans-serif;font-weight:600;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
+.footer-brand p{font-size:.86rem;line-height:1.7;max-width:290px;color:rgba(255,255,255,.62)}
+.footer-col h4{font-family:'Fraunces',serif;font-weight:600;font-size:.95rem;color:#fff;margin-bottom:11px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:7px}
+.footer-col ul li a{color:rgba(255,255,255,.58);text-decoration:none;font-size:.84rem;transition:.2s;cursor:pointer}
+.footer-col ul li a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.footer-bottom p{font-size:.8rem;color:rgba(255,255,255,.42)}
+
+/* TOAST */
+#otp-toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(90px);background:var(--green);color:#fff;padding:11px 24px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.88rem;z-index:9999;opacity:0;transition:transform .4s ease,opacity .4s ease;box-shadow:0 8px 28px rgba(0,0,0,.22);white-space:nowrap;pointer-events:none}
+#otp-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* CONTACT MODAL */
+.contact-modal-info{background:var(--green-pale);border-radius:10px;padding:16px;margin-bottom:16px}
+.contact-modal-info h4{font-family:'Fraunces',serif;font-size:1rem;color:var(--green);margin-bottom:8px}
+.contact-modal-info p{font-size:.84rem;color:var(--text-mid);margin-bottom:4px}
+
+@media(max-width:768px){
+  nav{padding:0 4%}
+  .nav-links,.nav-cta,.nav-login-btn{display:none}
+  .nav-user.show{display:none}
+  .hamburger{display:flex}
+  nav.menu-open .nav-links{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--parchment);padding:16px 5%;border-bottom:1.5px solid var(--parchment-dark);gap:13px;box-shadow:var(--shadow)}
+  nav.menu-open .nav-cta,nav.menu-open .nav-login-btn{display:block;margin:0 5% 10px}
+  section{padding:58px 4%}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:22px}
+  .states-grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
+  .section-header-row{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:480px){.hero-btns{flex-direction:column}.modal{padding:20px 15px}}
+
+/* ═══════ STATE DASHBOARD ═══════ */
+.state-dashboard{display:none;margin-top:28px;animation:fadeUp .4s ease both}
+.state-dashboard.open{display:block}
+.sdash-header{background:linear-gradient(135deg,var(--green) 0%,var(--green-light) 100%);border-radius:var(--radius) var(--radius) 0 0;padding:28px 28px 20px;color:#fff;position:relative;overflow:hidden}
+.sdash-header::before{content:'';position:absolute;right:-40px;top:-40px;width:180px;height:180px;background:rgba(245,200,66,.15);border-radius:50%}
+.sdash-header::after{content:'';position:absolute;right:60px;bottom:-30px;width:100px;height:100px;background:rgba(255,255,255,.06);border-radius:50%}
+.sdash-title-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.sdash-title{font-family:'Fraunces',serif;font-weight:800;font-size:1.6rem;color:#fff}
+.sdash-subtitle{font-size:.84rem;color:rgba(255,255,255,.7);margin-top:2px}
+.sdash-close{background:rgba(255,255,255,.15);border:none;color:#fff;width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s;flex-shrink:0}
+.sdash-close:hover{background:rgba(255,255,255,.28)}
+/* Category cards */
+.sdash-cats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:0 28px;margin-top:-18px;position:relative;z-index:2}
+.sdash-cat{background:#fff;border-radius:14px;padding:16px 10px 14px;text-align:center;cursor:pointer;transition:.25s;border:2px solid transparent;box-shadow:0 4px 16px rgba(0,0,0,.10)}
+.sdash-cat:hover{border-color:var(--green);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.sdash-cat.active{border-color:var(--terra);background:linear-gradient(135deg,#fff8f4,#fff)}
+.sdash-cat-icon{font-size:1.6rem;margin-bottom:6px}
+.sdash-cat-label{font-size:.72rem;font-weight:800;color:var(--green);display:block;margin-bottom:3px}
+.sdash-cat-count{font-size:.68rem;font-weight:700;color:var(--terra);background:var(--gold-pale);padding:2px 7px;border-radius:50px;display:inline-block}
+/* Trending bar */
+.sdash-trending{background:#fff;border-left:4px solid var(--gold);padding:12px 18px;margin:18px 28px 0;border-radius:0 10px 10px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sdash-trending-label{font-size:.72rem;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:1px;white-space:nowrap}
+.sdash-trending-tags{display:flex;gap:7px;flex-wrap:wrap}
+.sdash-trending-tag{background:var(--green-pale);color:var(--green);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:50px;cursor:pointer;transition:.2s}
+.sdash-trending-tag:hover{background:var(--green);color:#fff}
+/* Module panel */
+.sdash-module{display:none;padding:22px 28px 28px;background:#fff;border-radius:0 0 var(--radius) var(--radius);border:1.5px solid var(--parchment-dark);border-top:none}
+.sdash-module.active{display:block}
+/* Module toolbar */
+.mod-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.mod-search{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;background:var(--parchment);border:1.5px solid var(--parchment-dark);border-radius:50px;padding:8px 14px}
+.mod-search input{border:none;background:transparent;font-family:'Nunito',sans-serif;font-size:.84rem;color:var(--text);outline:none;flex:1}
+.mod-filter{background:var(--parchment);border:1.5px solid var(--parchment-dark);border-radius:50px;padding:8px 14px;font-family:'Nunito',sans-serif;font-size:.82rem;color:var(--text-mid);cursor:pointer;outline:none}
+.mod-sort{background:var(--parchment);border:1.5px solid var(--parchment-dark);border-radius:50px;padding:8px 14px;font-family:'Nunito',sans-serif;font-size:.82rem;color:var(--text-mid);cursor:pointer;outline:none}
+.mod-add-btn{background:var(--terra);color:#fff;border:none;padding:9px 18px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.82rem;cursor:pointer;transition:.2s;white-space:nowrap}
+.mod-add-btn:hover{background:var(--terra-light);transform:translateY(-1px)}
+/* Cards grid */
+.mod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.mod-card{background:#fff;border:1.5px solid var(--parchment-dark);border-radius:14px;overflow:hidden;transition:.25s;position:relative}
+.mod-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--green)}
+.mod-card-img{height:150px;background:linear-gradient(135deg,var(--green-pale),var(--gold-pale));display:flex;align-items:center;justify-content:center;font-size:2.4rem;position:relative;overflow:hidden}
+.mod-card-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.mod-card-body{padding:14px}
+.mod-card-cat{display:inline-block;background:var(--gold-pale);color:var(--green);font-size:.65rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:50px;border:1px solid var(--gold);margin-bottom:7px}
+.mod-card-name{font-family:'Fraunces',serif;font-weight:700;font-size:1rem;color:var(--green);margin-bottom:3px}
+.mod-card-meta{font-size:.76rem;color:var(--terra);font-weight:600;margin-bottom:5px}
+.mod-card-desc{font-size:.81rem;color:var(--text-mid);line-height:1.45;margin-bottom:10px}
+/* Card actions */
+.mod-card-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;border-top:1px solid var(--parchment-dark);padding-top:10px;margin-top:4px}
+.mod-action-btn{background:transparent;border:1.5px solid var(--parchment-dark);color:var(--text-mid);padding:5px 10px;border-radius:50px;font-size:.72rem;font-weight:700;font-family:'Nunito',sans-serif;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:4px}
+.mod-action-btn:hover{border-color:var(--green);color:var(--green)}
+.mod-action-btn.liked{border-color:var(--terra);color:var(--terra)}
+.mod-action-btn.saved{border-color:var(--gold);color:#b8860b}
+.mod-map-btn{background:var(--green-pale);border:1.5px solid var(--green);color:var(--green);padding:5px 10px;border-radius:50px;font-size:.72rem;font-weight:700;font-family:'Nunito',sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px;transition:.2s}
+.mod-map-btn:hover{background:var(--green);color:#fff}
+/* Rating stars */
+.mod-stars{color:var(--gold);font-size:.82rem;letter-spacing:1px;margin-bottom:5px}
+/* Trip status badge */
+.trip-status{display:inline-flex;align-items:center;gap:4px;font-size:.68rem;font-weight:700;padding:3px 9px;border-radius:50px}
+.trip-status.open{background:#e8f5e9;color:#2e7d32;border:1px solid #a5d6a7}
+.trip-status.full{background:#fff3e0;color:#e65100;border:1px solid #ffcc80}
+.trip-status.done{background:#f3e5f5;color:#6a1b9a;border:1px solid #ce93d8}
+/* Partner card */
+.partner-mod-card{background:#fff;border:1.5px solid var(--parchment-dark);border-radius:14px;padding:18px;transition:.25s}
+.partner-mod-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--green)}
+.pmc-avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--terra));color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;font-family:'Fraunces',serif;margin-bottom:10px}
+.pmc-name{font-family:'Fraunces',serif;font-weight:700;font-size:1rem;color:var(--green);margin-bottom:3px}
+.pmc-badges{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:7px}
+.pmc-badge{background:var(--green-pale);color:var(--green);font-size:.66rem;font-weight:700;padding:2px 8px;border-radius:50px}
+.pmc-bio{font-size:.81rem;color:var(--text-mid);line-height:1.5;margin-bottom:10px}
+.pmc-actions{display:flex;gap:7px}
+.pmc-req-btn{flex:1;background:var(--green);color:#fff;border:none;padding:8px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.78rem;cursor:pointer;transition:.2s}
+.pmc-req-btn:hover{background:var(--green-light)}
+.pmc-chat-btn{flex:1;background:var(--terra);color:#fff;border:none;padding:8px;border-radius:50px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.78rem;cursor:pointer;transition:.2s}
+.pmc-chat-btn:hover{background:var(--terra-light)}
+/* Empty module */
+.mod-empty{text-align:center;padding:40px 20px;color:var(--text-light)}
+.mod-empty .me-icon{font-size:2.6rem;margin-bottom:10px}
+.mod-empty p{font-size:.9rem;margin-bottom:14px}
+/* Floating action button cluster */
+.fab-cluster{position:fixed;bottom:28px;right:24px;z-index:900;display:flex;flex-direction:column;gap:9px;align-items:flex-end}
+.fab-main{width:54px;height:54px;background:var(--terra);color:#fff;border:none;border-radius:50%;font-size:1.4rem;cursor:pointer;box-shadow:0 6px 24px rgba(224,123,57,.45);transition:.2s;display:flex;align-items:center;justify-content:center}
+.fab-main:hover{background:var(--terra-light);transform:scale(1.08)}
+.fab-items{display:none;flex-direction:column;gap:8px;align-items:flex-end}
+.fab-cluster.open .fab-items{display:flex}
+.fab-item{display:flex;align-items:center;gap:9px;cursor:pointer}
+.fab-item-label{background:var(--green);color:#fff;font-size:.75rem;font-weight:700;padding:5px 12px;border-radius:50px;white-space:nowrap;box-shadow:var(--shadow)}
+.fab-item-btn{width:40px;height:40px;border-radius:50%;border:none;font-size:1rem;cursor:pointer;box-shadow:var(--shadow);transition:.2s;display:flex;align-items:center;justify-content:center}
+.fab-item-btn:hover{transform:scale(1.1)}
+/* Comments */
+.comments-section{margin-top:10px;border-top:1px solid var(--parchment-dark);padding-top:10px}
+.comment-input-row{display:flex;gap:7px;margin-bottom:8px}
+.comment-input-row input{flex:1;border:1.5px solid var(--parchment-dark);border-radius:50px;padding:7px 13px;font-family:'Nunito',sans-serif;font-size:.8rem;outline:none}
+.comment-input-row input:focus{border-color:var(--green)}
+.comment-input-row button{background:var(--green);color:#fff;border:none;padding:7px 14px;border-radius:50px;font-size:.78rem;font-weight:700;font-family:'Nunito',sans-serif;cursor:pointer}
+.comment-item{font-size:.78rem;color:var(--text-mid);padding:4px 0;border-bottom:1px solid var(--parchment-dark)}
+.comment-item strong{color:var(--green)}
+/* Trending section */
+.sdash-trending-section{background:linear-gradient(135deg,var(--gold-pale),#fff);border:1.5px solid var(--gold);border-radius:var(--radius);padding:22px 24px;margin:18px 0 0}
+.sdash-trending-title{font-family:'Fraunces',serif;font-weight:800;font-size:1.1rem;color:var(--green);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.trending-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.trending-chip{background:#fff;border:1.5px solid var(--parchment-dark);border-radius:10px;padding:10px 12px;cursor:pointer;transition:.2s;display:flex;align-items:center;gap:9px}
+.trending-chip:hover{border-color:var(--terra);transform:translateY(-2px);box-shadow:var(--shadow)}
+.trending-chip-icon{font-size:1.3rem}
+.trending-chip-text{font-size:.78rem;font-weight:700;color:var(--green);line-height:1.3}
+.trending-chip-sub{font-size:.66rem;color:var(--text-light)}
+@media(max-width:768px){
+  .sdash-cats{grid-template-columns:repeat(3,1fr)}
+  .sdash-module,.sdash-cats,.sdash-header,.sdash-trending{padding-left:14px;padding-right:14px}
+  .mod-toolbar{flex-direction:column;align-items:stretch}
+  .mod-search{min-width:0}
+}
+@media(max-width:480px){
+  .sdash-cats{grid-template-columns:repeat(2,1fr)}
+  .sdash-title{font-size:1.2rem}
+}
+/* Film grade. Change these tokens to retune both the old components and the new ones. */
+:root {
+  color-scheme: dark; --parchment:#101b18; --parchment-dark:#33423a; --green:#edd9ac; --green-light:#f6d397;
+  --green-pale:#1d3029; --terra:#edb96d; --terra-light:#ffd391; --gold:#e8b768; --gold-pale:#343022;
+  --text:#f3f0e7; --text-mid:#d2d7cc; --text-light:#b2bcb1; --white:#1b2722; --surface:#192620;
+  --panel:#1b2822; --line:#36443b; --accent:#e8ba76; --ink:#152019; --nav-glass:rgba(15,25,21,.91);
+  --shadow:0 3px 8px #0002,0 16px 32px #0002; --radius:16px; --gutter:clamp(20px,5.5vw,104px);
+}
+:root[data-theme="light"] {
+  color-scheme:light; --parchment:#fdf6ec; --parchment-dark:#ddcfb7; --green:#2d5016; --green-light:#426629;
+  --green-pale:#ecf0df; --terra:#93501f; --terra-light:#b75f26; --gold:#f5c842; --gold-pale:#f9e9bc;
+  --text:#202b21; --text-mid:#435144; --text-light:#566456; --surface:#fffaf0; --white:#fffaf0;
+  --panel:#fbf3e5; --line:#d8cfb9; --accent:#92541c; --nav-glass:rgba(253,246,236,.93);
+}
+html{scroll-padding-top:80px}body{background:var(--parchment);color:var(--text);font-size:1rem}
+button,a,input,textarea,select{font:inherit}button,a{touch-action:manipulation}
+:focus-visible{outline:3px solid #e7a74b!important;outline-offset:4px}button:disabled{cursor:default}
+.icon{display:inline-block;width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.skip{position:fixed;left:16px;top:-80px;z-index:4000;background:#fff;color:#152019;padding:12px 16px}.skip:focus{top:8px}
+section{padding:clamp(56px,7vw,104px) var(--gutter)}.section-title{font-weight:400;color:var(--text);letter-spacing:-.045em;font-size:clamp(2.25rem,4vw,4rem);line-height:1.07}
+.section-header{text-align:left;margin-bottom:32px}.section-sub{margin:0;max-width:660px;color:var(--text-light);font-size:1rem}
+.section-label,.eyebrow{background:none;border:0;padding:0;border-radius:0;color:var(--accent);text-transform:uppercase;letter-spacing:.2em;font-weight:800;font-size:.72rem}
+.eyebrow{display:flex;gap:12px;align-items:center;margin-bottom:14px}.short-rule{width:30px;height:1px;background:currentColor;display:inline-block}
+.accent-point{color:var(--accent)}
+#navbar{height:76px;padding:0 var(--gutter);background:transparent;border:0;backdrop-filter:none;box-shadow:none;gap:20px;color:#fff8e9;transition:background .3s,color .3s}
+#navbar.scrolled,#navbar.menu-open{background:var(--nav-glass);color:var(--text);backdrop-filter:blur(18px);box-shadow:0 1px 0 var(--line)}
+.nav-logo{gap:9px;color:inherit;flex:none}.nav-logo-icon{color:#f0bd72;background:transparent;border-radius:0;width:38px;height:38px}.nav-logo-icon .icon{width:38px;height:38px}
+.nav-logo-text{color:inherit;font-family:'Fraunces',Georgia,serif;font-size:clamp(1.1rem,1.6vw,1.55rem);font-weight:600;letter-spacing:-.045em}
+.nav-logo-text span{display:none}.nav-links{gap:clamp(12px,1.6vw,28px);align-items:center}.nav-links a,.nav-user-name,.nav-logout{color:inherit}.nav-links a{font-size:.86rem;white-space:nowrap}
+.nav-links a.active,.nav-links a:hover{color:inherit}.nav-links a.active::after{background:#eab879;bottom:-8px;height:1px}
+.nav-right{gap:10px}.nav-login-btn,.nav-cta,.add-btn,.mod-add-btn,.submit-btn,.film-primary,.film-secondary{border-radius:6px;font-size:.9rem;font-weight:700}
+#navbar .nav-login-btn{background:transparent;color:inherit;border:1px solid currentColor;padding:8px 14px;margin:0}
+#navbar .nav-cta,.film-primary,.add-btn,.mod-add-btn,.submit-btn,.fab-main{background:#e8b773;color:#1b2218;border:0}.nav-user-avatar{background:#e8b773;color:#1b2218}
+.round,.film-control{border:1px solid var(--line);background:transparent;color:var(--text);width:40px;height:40px;border-radius:50%;display:inline-grid;place-items:center;cursor:pointer}
+.round:hover{background:var(--green-pale)}.round:disabled{opacity:.35}#themeToggle{color:inherit;border:0;background:none;width:40px;height:40px}
+.hamburger{color:inherit;height:40px;justify-content:center}.hamburger span{background:currentColor}
+#hero{isolation:isolate;position:relative;display:flex;justify-content:center;overflow:hidden;padding:120px var(--gutter) 148px;min-height:100vh;min-height:100svh;background:#233529;color:#faf7ef}
+.film-stage,.film-shade,.film-grain{position:absolute;inset:0;pointer-events:none}.film-stage{z-index:-4;transform:translateY(var(--film-scroll,0px));overflow:hidden}
+.film-stage img,.film-stage video{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:58% 52%}
+.film-stage .film-still,.film-stage video{opacity:0;transition:opacity 1s ease}.film-stage .on{opacity:1}.film-stage .film-still.on{animation:ken var(--chapter,11s) linear both}
+@keyframes ken{from{transform:scale(1)}to{transform:scale(1.055)}}
+.film-shade{z-index:-3;background:linear-gradient(90deg,rgba(7,18,13,.81),rgba(8,17,15,.42) 49%,rgba(9,13,11,.07) 80%),linear-gradient(0deg,#08140fd9,transparent 34%,transparent 70%,#0a120d88),radial-gradient(ellipse at 60% 46%,transparent 40%,#04110d55 100%)}
+.film-grain{z-index:-2;opacity:.047;background-image:url("assets/img/grain.png");background-repeat:repeat}
+.hero-content{max-width:790px;z-index:1}.on-film{color:#f0c98f;margin-bottom:24px}
+#filmTitle{font-family:'Fraunces',Georgia,serif;font-size:clamp(4.25rem,8.9vw,9.8rem);font-weight:400;line-height:.98;letter-spacing:-.065em;margin:0}
+#filmTitle span{display:block;overflow:hidden;padding:0 .08em .09em 0;margin-bottom:-.09em}#filmTitle b,#filmTitle i{display:inline-block;font-weight:400;animation:letterbox .9s cubic-bezier(.2,.7,.21,1) both}#filmTitle i{color:#f1cc91;animation-delay:.13s}
+@keyframes letterbox{from{transform:translateY(105%)}to{transform:translateY(0)}}
+.hero-deck{color:#f0eee5;max-width:410px;font-size:clamp(1.02rem,1.55vw,1.3rem);line-height:1.55;margin:24px 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;animation:fadeUp .75s .18s both}
+.film-primary,.film-secondary{display:inline-flex;min-height:48px;gap:10px;align-items:center;justify-content:center;text-decoration:none;padding:12px 20px;transition:box-shadow .2s,background .2s}
+.film-secondary{color:#fffaf0;background:#15221859;border:1px solid #ffffff78;backdrop-filter:blur(7px)}.film-secondary:hover{background:#18261ed9}.film-primary:hover,.add-btn:hover,.mod-add-btn:hover,.submit-btn:hover{background:#f5c986;color:#172118;box-shadow:0 4px 24px #e4ad5130}
+.film-bottom{position:absolute;bottom:36px;left:var(--gutter);right:var(--gutter);display:flex;align-items:flex-end;justify-content:space-between;gap:16px;z-index:1}
+.scroll-cue,.scene-label{font-size:.67rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.scroll-cue{display:flex;align-items:center;gap:12px;color:#f2eee0;text-decoration:none}.scroll-line{width:1px;height:35px;background:linear-gradient(#ffffff33,#efcd8e)}
+.scene{display:flex;gap:20px;align-items:center}.scene-info{text-align:right}.scene-label{color:#e7cc9f;display:block;font-size:.64rem}.scene-place{display:flex;align-items:center;gap:5px;margin:3px 0 0 auto;background:none;border:none;color:#fff8eb;font-family:'Fraunces',Georgia,serif;font-size:1.45rem;cursor:pointer}.scene-place .icon{width:15px;height:15px}
+.reel-controls,.chapters,.shelf-tools{display:flex;align-items:center;gap:8px}.chapters{gap:3px}.chapter{background:none;border:0;width:21px;height:36px;cursor:pointer;display:grid;place-items:center}.chapter::after{content:'';background:#dadbd685;width:100%;height:2px}.chapter[aria-pressed=true]::after{background:#efc180;height:3px}
+.film-control{color:#fff;border-color:#fff7;width:36px;height:36px}.film-control:hover{background:#fff2}.film-control .icon{width:16px;height:16px}
+.film-ridge{position:absolute;bottom:-2px;left:0;width:100%;height:18px;color:var(--parchment);fill:currentColor;pointer-events:none;transform:scaleY(var(--ridge-scale,1));transform-origin:bottom}
+#featured{padding-top:48px;padding-bottom:56px;background:var(--parchment);border-bottom:1px solid var(--line)}
+.shelf-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}.shelf-heading h2{margin:0}.shelf-tools{gap:8px}.all-link{color:var(--text-mid);font-weight:600;font-size:.88rem;text-underline-offset:5px;margin-right:8px}
+.feature-reel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,calc((100% - 48px) / 3.55));gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding:2px 2px 14px;overscroll-behavior-inline:contain}
+.tile{width:100%;text-align:left;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:24px;min-width:0;border:1px solid #ffffff20;border-radius:12px;overflow:hidden;background:linear-gradient(140deg,#384d3b,#182923);color:#fff9ed;cursor:pointer;box-shadow:0 2px 5px #0002,0 10px 22px #0002;scroll-snap-align:start;transition:transform .22s,box-shadow .22s}
+.tile::after,.poster-shade{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#06130ff0,transparent 86%);pointer-events:none}.tile:hover{box-shadow:0 12px 24px #0005}.tile-media{position:absolute;inset:0;z-index:-2;overflow:hidden}.tile-title{font:400 clamp(1.5rem,2.3vw,2.4rem)/1.05 'Fraunces',Georgia,serif;letter-spacing:-.04em}.tile-meta{color:#ebe0cb;font-size:.8rem}
+.feature-tile{aspect-ratio:1.36}.feature-tile .tile-kicker{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#f2cf9b;font-weight:800}.tile-lens{align-self:flex-start;margin-bottom:auto;color:#fff8e7}
+.media-fallback{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 75% 0%,var(--tint,#637852),transparent 72%),linear-gradient(145deg,#30493d,#152523);color:#fff9e59e}.media-fallback .icon{width:48px;height:48px;stroke-width:1.1}
+.media-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;filter:blur(9px);transition:opacity .55s,filter .7s}.media-photo.ready{opacity:1;filter:blur(0)}
+.blur-wash{position:absolute;inset:-5%;background-size:cover;background-position:center;filter:blur(14px);opacity:.8;pointer-events:none}
+.states-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,195px),1fr));gap:16px}.state-tile{aspect-ratio:1.38;padding:16px}.state-tile .tile-title{font-size:clamp(1.35rem,1.7vw,2rem)}.state-tile .tile-meta{font-size:.76rem}
+.state-dashboard{scroll-margin-top:88px}.sdash-header{position:relative;isolation:isolate;overflow:hidden;padding:clamp(24px,5vw,72px);border-radius:16px 16px 0 0;min-height:260px;display:flex;align-items:end;background:#233a2a}
+.sdash-header::before,.sdash-header::after{display:none}.sdash-title-row{width:100%;margin:0;align-items:end}.sdash-title{font-size:clamp(2.5rem,6vw,6rem);line-height:1;font-weight:400;letter-spacing:-.055em}.sdash-subtitle{margin:8px 0;color:#f1ebdd;font-size:1rem}.state-facts{display:flex;gap:8px;flex-wrap:wrap}.state-facts span{color:white;background:#0d1b14ad;border:1px solid #fff5;border-radius:30px;padding:5px 10px;font-size:.8rem}
+.sdash-close{position:absolute;top:16px;right:16px;color:white;background:#11201699;border:1px solid #fff7}.sdash-cats{display:flex;flex-wrap:wrap;gap:8px;padding:16px;margin:0;background:var(--panel)}.sdash-cat,.sdash-cat.active{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:24px;border:1px solid var(--line);background:var(--surface);box-shadow:none;font:inherit}.sdash-cat.active{border-color:var(--accent);background:var(--gold-pale)}.sdash-cat-icon{display:none}.sdash-cat-label{margin:0;font-size:.85rem}.sdash-trending{margin:0;padding:12px 16px;background:var(--green-pale);border:0}.sdash-trending[hidden]{display:none}.sdash-module,.sdash-trending-section,.trending-chip,.partner-mod-card,.mod-card,.gem-card,.story-card,.trip-card,.partner-card{background:var(--surface);border:1px solid var(--line)}
+.sdash-module{border-top:0}.mod-grid,.gems-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr))}.empty-state,.mod-empty{grid-column:1/-1}
+#features{background:var(--green-pale)}#features::before{display:none}#features .section-label{background:none;border:0;color:var(--accent)}#features .section-title,.feature-card h3{color:var(--text)}#features .section-sub,.feature-card p{color:var(--text-mid)}.feature-card,.feature-card:hover{background:var(--surface);border:1px solid var(--line)}.feature-card .add-btn{background:transparent;border:1px solid var(--line);color:var(--green)}.feature-icon{color:var(--accent)}.feature-icon .icon{width:30px;height:30px}
+#trips,#stories,#gems,#tourist-spots{background:var(--parchment)!important;border-top:1px solid var(--line)}
+.gem-img,.mod-card-img{isolation:isolate;height:190px}.gem-img .media-photo,.mod-card-img .media-photo{z-index:1}
+.spot-art{position:relative;isolation:isolate;padding:18px;display:flex;flex-direction:column;align-items:flex-start;justify-content:end;height:190px;color:#fff9e9;background:#20372a}
+.spot-art .tile-media{z-index:-2}.spot-art .tile-kicker{font-size:.71rem;text-transform:uppercase;letter-spacing:.12em;color:#efd29e}.spot-art h3{font:400 1.65rem/1.1 'Fraunces',Georgia,serif;letter-spacing:-.035em}.spot-art .media-fallback .icon{transform:translate(80%,-24%)}
+.gem-desc,.mod-card-desc{font-size:.92rem;line-height:1.55}.gem-body,.mod-card-body{padding:18px}.spot-more{margin-top:12px;font-size:.85rem;color:var(--text-mid)}.spot-more summary{cursor:pointer;color:var(--accent);padding:4px 0}
+.skeleton{min-height:150px;border-radius:12px;background:linear-gradient(100deg,var(--surface) 10%,var(--green-pale) 45%,var(--surface) 80%);background-size:200% 100%;animation:shimmer 1.8s infinite}@keyframes shimmer{to{background-position:-200% 0}}
+.modal-overlay{display:flex;visibility:hidden;opacity:0;pointer-events:none;background:#08120ed4;backdrop-filter:blur(9px);transition:opacity .2s,visibility 0s .2s}
+.modal-overlay.open{visibility:visible;opacity:1;pointer-events:auto;transition-delay:0s}.modal{border:1px solid var(--line);background:color-mix(in srgb,var(--panel) 92%,transparent);box-shadow:0 24px 96px #0006;transform:translateY(10px) scale(.98);animation:none;transition:transform .2s}.modal-overlay.open .modal{transform:none}
+body:has(.modal-overlay.open){overflow:hidden}.modal-close{color:var(--text)}.form-group input,.form-group textarea,.form-group select,.comment-input-row input,#spotsStateFilter{background:var(--parchment);color:var(--text);border:1px solid var(--line)}.comment-input-row input{min-width:0}.auth-switch a{color:var(--accent)}.sdash-trending-title,.gem-name,.mod-card-name{color:var(--text)}
+.connect-btn,.pmc-req-btn,.pmc-chat-btn,.comment-input-row button,.fab-item-label,#otp-toast,.interested-btn{background:#e8b773;color:#172018}
+#otp-toast{white-space:normal;max-width:min(92vw,620px);width:max-content;text-align:center}footer{background:#0c1713}.fab-cluster{right:18px;bottom:18px}.fab-main{width:46px;height:46px}.at-cover .fab-cluster:not(.open){visibility:hidden}
+.reveal{opacity:1;transform:none}.reveal.entered{animation:fadeUp .55s ease both}.feature-reel:focus-visible{outline-offset:2px}
+@media(min-width:1100px) and (pointer:fine){.tile{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewBox='0 0 23 23'%3E%3Ccircle cx='11' cy='11' r='8' fill='%2314221a' stroke='%23edc285'/%3E%3Cpath d='M7 11h8m-4-4v8' stroke='%23edc285'/%3E%3C/svg%3E") 11 11,pointer}}
+@media(max-width:1140px){.nav-links{display:none}.hamburger{display:flex}#navbar.menu-open .nav-links{display:flex;position:absolute;top:100%;left:0;right:0;padding:16px var(--gutter);flex-direction:column;align-items:start;gap:12px;background:var(--panel);color:var(--text);box-shadow:var(--shadow)}#navbar.menu-open .nav-links a{display:block;padding:5px}}
+@media(max-width:760px){#navbar{height:64px;padding:0 20px;gap:8px}.nav-right{gap:4px}#navbar .nav-cta,#navbar.menu-open .nav-cta{display:none}.nav-user.show{display:flex}.nav-user-name{display:none}.nav-login-btn{display:block}#navbar.menu-open .nav-login-btn{margin:0}.nav-logo-icon,.nav-logo-icon .icon{width:30px;height:30px}#hero{padding-top:108px;padding-bottom:150px}.hero-deck{max-width:330px}.film-shade{background:linear-gradient(90deg,#091710a6,#09171033),linear-gradient(0deg,#07100fd9,transparent 40%,transparent 72%,#07100f77)}.scene{gap:8px}.film-bottom{bottom:26px}.chapters{gap:2px}.chapter{width:16px}.scene-info{text-align:left}.scene-place{margin-left:0}.shelf-heading{gap:12px}.shelf-tools .round{display:none}.shelf-tools .all-link{white-space:nowrap;margin:0}.feature-reel{grid-auto-columns:75%;gap:12px}.states-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.state-tile{aspect-ratio:1.05;padding:12px}.state-facts{gap:6px}.mod-search input{width:100%}.form-group input,.form-group textarea,.form-group select{font-size:16px}.feature-card{padding:24px}.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}.sdash-module{padding:16px}.section-header-row{align-items:start}}
+@media(max-width:520px){#filmTitle{font-size:clamp(3.55rem,12.2vw,4.8rem)}.on-film{margin-bottom:18px}.hero-actions{gap:8px}.hero-actions a{padding:10px 12px;font-size:.82rem;min-height:44px}.hero-actions .icon{width:16px;height:16px}.scene{display:grid;justify-items:end;gap:2px}.scene-info{text-align:right}.scene-place{margin-left:auto}.scroll-cue{font-size:.58rem}.scene-label{font-size:.58rem}.film-control{width:30px;height:30px}.shelf-heading{align-items:end}.feature-reel{grid-auto-columns:83%}.shelf-heading .section-title{font-size:2.05rem}.all-link{font-size:.78rem}.film-bottom{align-items:end}.sdash-cats{padding:12px}.form-row{grid-template-columns:1fr}.section-title{overflow-wrap:break-word}.mod-grid,.gems-grid,.partners-grid,.stories-grid,.trips-grid{grid-template-columns:1fr}.modal{padding:24px 18px}.nav-logo-text{font-size:1.05rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.film-stage,.film-ridge,.tile,.magnetic{transform:none!important}}
+
+.terrain-divider{height:48px;position:relative;overflow:hidden;background:var(--parchment);color:var(--green-pale);margin-bottom:-1px}
+.terrain-divider svg{position:absolute;left:0;bottom:-1px;width:100%;height:100%;fill:currentColor}
+.terrain-divider .far-range{opacity:.5;transform:translateY(var(--far,0px))}.terrain-divider .near-range{transform:translateY(var(--near,0px))}
+.scene-place.changed span{animation:name-in .45s both}@keyframes name-in{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}
+.story-photo{position:relative;overflow:hidden}.sdash-trending-tag{border:1px solid var(--line)}
+.image-preview{position:absolute;inset:-4%;height:108%;width:108%;object-fit:cover;filter:blur(13px);pointer-events:none}
+@media(min-width:900px){#hero .hero-content{max-width:min(1030px,87vw)}#hero #filmTitle{font-size:clamp(5.5rem,8.4vw,9rem)}#filmTitle i{white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.terrain-divider svg{transform:none!important}}
+.tile-count{font-size:.7rem;color:#f7deac}.credits-list{list-style:none}#contactDraft:not(:empty){padding-top:16px}#contactDraft a{text-decoration:none}
+
+.more-row{grid-column:1/-1;text-align:center}.atlas-counts{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;color:var(--text-light);font-size:.9rem}.atlas-counts b{color:var(--text);font-variant-numeric:tabular-nums}.media-fallback .icon{position:relative}.credits-list{display:grid;gap:16px}.credits-list a,.modal-sub a{color:var(--accent)}.credits-list small{display:block;color:var(--text-light)}.footer-col button,.auth-switch button{background:none;border:0;color:inherit;cursor:pointer;font:inherit}.auth-switch button{text-decoration:underline;color:var(--terra)}
+/* The card is a large touch target. Its native title button also works with
+   Enter and Space; likes, comments, disclosure controls and map links stay independent. */
+.modal-overlay{top:0;right:0;bottom:0;left:0}
+.spot-entry{cursor:pointer}
+.spot-title-button{background:none;border:0;padding:0;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer}
+.spot-entry:hover .spot-title-button,.spot-title-button:focus-visible{text-decoration:underline;text-underline-offset:.15em}
+.spot-open-hint{color:#fff1d0;font-size:.77rem;font-weight:700;margin-top:4px}
+#spotDetailModal .modal{padding:0;max-width:620px}
+.spot-detail-head{min-height:210px;height:auto;padding:64px 24px 24px;border-radius:var(--radius) var(--radius) 0 0}
+.spot-detail-head h2{font:400 clamp(1.8rem,5vw,3rem)/1.08 'Fraunces',Georgia,serif;color:white;margin:3px 0 0}
+#spotDetailModal .modal-close{z-index:2;color:white;background:#11231dde;width:40px;height:40px}
+.spot-detail-body{display:grid;gap:16px;padding:24px;line-height:1.55;overflow-wrap:anywhere}
+.spot-detail-body [hidden]{display:none}
+.spot-detail-body h3{font-size:1rem;color:var(--text);margin:0 0 3px}
+.spot-detail-body p{white-space:pre-line}.spot-detail-body a{justify-self:start}
+.regional-caption,.photo-credit{font:600 .78rem/1.5 'Nunito',sans-serif;color:var(--text-mid);overflow-wrap:anywhere}
+.gem-body .regional-caption{margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.spot-detail-body .photo-credit{margin:0 0 16px}.photo-credit a{color:var(--accent);text-decoration:underline}
+</style>
+</head>
+<body class="at-cover"><svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden"><defs><symbol id="ic-ridge" viewBox="0 0 24 24"><path d="m2 19 7-12 5 8 3-5 5 9H2Z"/><path d="m6.5 11.5 2.5 2 2-2"/><circle cx="16.8" cy="5.6" r="1.8"/></symbol><symbol id="ic-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.4 5.6L8 16l2.4-5.6Z"/></symbol><symbol id="ic-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m1-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 4v2"/></symbol><symbol id="ic-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol><symbol id="ic-moon" viewBox="0 0 24 24"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></symbol><symbol id="ic-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></symbol><symbol id="ic-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol><symbol id="ic-prev" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol><symbol id="ic-next" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol><symbol id="ic-water" viewBox="0 0 24 24"><path d="M2 10q2.5-3 5 0t5 0 5 0 5 0M2 15q2.5-3 5 0t5 0 5 0 5 0"/><circle cx="12" cy="5" r="2"/></symbol><symbol id="ic-heritage" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6H2Zm2 12h16M6 11v7m4-7v7m4-7v7m4-7v7"/></symbol><symbol id="ic-leaf" viewBox="0 0 24 24"><path d="M4 19C0 7 12 9 20 3c1 10-1 17-11 16m-5 2L16 9"/></symbol><symbol id="ic-food" viewBox="0 0 24 24"><path d="M6 3v7m-3-7v5q0 4 3 4t3-4V3M6 12v9m11-18q-4 5-3 10h3m0-10v18"/></symbol><symbol id="ic-book" viewBox="0 0 24 24"><path d="M4 4h13q3 0 3 3v13H7a3 3 0 0 1-3-3Zm0 13q0-2 3-2h13M8 8h8"/></symbol><symbol id="ic-lens" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v12H3Z"/><circle cx="12" cy="13" r="3.5"/></symbol><symbol id="ic-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol></defs></svg><a class="skip" href="#states">Skip to destinations</a>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-icon"><svg class="icon" aria-hidden="true"><use href="#ic-ridge"/></svg></div>
+    <div class="nav-logo-text">Oru Trip Pokam<span>Shall We Go on a Trip?</span></div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#states">Destinations</a></li>
+    <li><a href="#gems">Hidden Gems</a></li>
+    <li><a href="#tourist-spots">Tourist Spots</a></li>
+    <li><a href="#partners">Partners</a></li>
+    <li><a href="#trips">Trips</a></li>
+    <li><a href="#stories">Stories</a></li>
+  </ul>
+  <div class="nav-right"><button type="button" id="themeToggle" class="round" aria-label="Switch to parchment theme"><svg class="icon" aria-hidden="true"><use href="#ic-sun"/></svg></button>
+    <div class="nav-user" id="navUser">
+      <div class="nav-user-avatar" id="navAvatar">A</div>
+      <span class="nav-user-name" id="navUserName">User</span>
+      <button class="nav-logout" onclick="logout()">Logout</button>
+    </div>
+    <button class="nav-login-btn" id="navLoginBtn" onclick="openModal('login')">Login</button>
+    <button class="nav-cta" onclick="openModal('gem')">+ Add a Place</button>
+    <button class="hamburger" id="hamburger" aria-label="Navigation menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- Hero media and scene timing are configured in FILM below. -->
+<section id="hero" aria-labelledby="filmTitle">
+  <div class="film-stage" aria-hidden="true">
+    <img class="cover-art" src="assets/img/cover.webp" fetchpriority="high" width="1600" height="900" alt="">
+    <img class="film-still" id="stillA" alt="" decoding="async">
+    <img class="film-still" id="stillB" alt="" decoding="async">
+    <video id="heroFilm" muted autoplay playsinline loop preload="none" poster="assets/img/cover.webp"></video>
+  </div>
+  <div class="film-shade" aria-hidden="true"></div><div class="film-grain" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="eyebrow on-film"><span class="short-rule"></span> An Indian travel journal</p>
+    <h1 id="filmTitle"><span><b>India,</b></span><span><i>frame by frame.</i></span></h1>
+    <p class="hero-deck">Find places worth the detour, and people to share the road with.</p>
+    <div class="hero-actions"><a class="film-primary magnetic" href="#states"><svg class="icon"><use href="#ic-compass"/></svg>Explore destinations</a>
+    <a class="film-secondary" href="#partners"><svg class="icon"><use href="#ic-people"/></svg>Find travel partners</a></div>
+  </div>
+  <div class="film-bottom">
+    <a href="#featured" class="scroll-cue"><span class="scroll-line"></span>Scroll to explore</a>
+    <div class="scene"><div class="scene-info"><span class="scene-label" id="sceneLabel">Cover illustration</span>
+      <button id="sceneLink" class="scene-place" type="button"><svg class="icon"><use href="#ic-pin"/></svg><span id="sceneName">Kerala</span></button></div>
+      <div class="reel-controls"><div id="chapters" class="chapters" aria-label="Choose a destination"></div>
+      <button type="button" class="round film-control" id="filmPause" aria-label="Pause scenes"><svg class="icon"><use href="#ic-pause"/></svg></button></div>
+    </div>
+  </div>
+  <svg class="film-ridge" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 49 100 32 148 40 240 15 312 31 410 21 555 46 625 34 712 41 845 18 885 27 994 6 1062 26 1164 13 1230 26 1348 17 1440 44V60H0Z"/></svg>
+</section>
+<section id="featured" aria-labelledby="featuredTitle">
+  <div class="shelf-heading"><div><p class="eyebrow"><span class="short-rule"></span>The destination edit</p><h2 class="section-title" id="featuredTitle">Featured destinations<span class="accent-point">.</span></h2></div>
+    <div class="shelf-tools"><a href="#states" class="all-link">View all 36</a><button class="round" id="prevFeature" aria-label="Previous destinations"><svg class="icon"><use href="#ic-prev"/></svg></button><button class="round" id="nextFeature" aria-label="Next destinations"><svg class="icon"><use href="#ic-next"/></svg></button></div>
+  </div>
+  <div class="feature-reel" id="featureReel" tabindex="0" aria-label="Featured destinations"></div>
+</section>
+
+<!-- STATES -->
+<section id="states">
+  <div class="section-header reveal">
+    <div class="section-label">The India atlas</div>
+    <h2 class="section-title">Explore the states &amp; territories<span class="accent-point">.</span></h2>
+    <p class="section-sub">Open a state guide for places, local stories and upcoming trips.</p><div class="atlas-counts"><span><b data-total="36">36</b> states &amp; UTs</span><span><b data-total="9000">9,000</b> listed spots</span><span><b id="travelersCount">—</b> traveler profiles</span></div>
+  </div>
+  <div class="states-grid reveal" id="statesGrid"></div>
+  <!-- STATE DASHBOARD -->
+  <div class="state-dashboard" id="stateDashboard">
+    <!-- Header -->
+    <div class="sdash-header"><div class="tile-media" id="statePoster"></div><div class="poster-shade"></div>
+      <div class="sdash-title-row">
+        <div>
+          <div class="sdash-title" id="sdashTitle" role="heading" aria-level="3" tabindex="-1">🌴 Kerala</div>
+          <div class="sdash-subtitle">Backwaters & Spice · Explore, Share, Connect</div><div class="state-facts" id="stateFacts"></div>
+        </div>
+        <button class="sdash-close" aria-label="Close state guide" onclick="closeStatePanel()">✕</button>
+      </div>
+    </div>
+    <!-- Category cards -->
+    <div class="sdash-cats">
+      <button type="button" class="sdash-cat active" onclick="openModule('spots')" id="catSpots">
+        <div class="sdash-cat-icon">📍</div>
+        <span class="sdash-cat-label">Tourist Spots</span>
+        <span class="sdash-cat-count" id="cntSpots">0</span></button>
+      <button type="button" class="sdash-cat" onclick="openModule('gems')" id="catGems">
+        <div class="sdash-cat-icon">💎</div>
+        <span class="sdash-cat-label">Hidden Gems</span>
+        <span class="sdash-cat-count" id="cntGems">0</span></button>
+      <button type="button" class="sdash-cat" onclick="openModule('partners')" id="catPartners">
+        <div class="sdash-cat-icon">🤝</div>
+        <span class="sdash-cat-label">Partners</span>
+        <span class="sdash-cat-count" id="cntPartners">0</span></button>
+      <button type="button" class="sdash-cat" onclick="openModule('trips')" id="catTrips">
+        <div class="sdash-cat-icon">🗺️</div>
+        <span class="sdash-cat-label">Trip Plans</span>
+        <span class="sdash-cat-count" id="cntTrips">0</span></button>
+      <button type="button" class="sdash-cat" onclick="openModule('stories')" id="catStories">
+        <div class="sdash-cat-icon">📖</div>
+        <span class="sdash-cat-label">Stories</span>
+        <span class="sdash-cat-count" id="cntStories">0</span></button>
+    </div>
+    <!-- Trending bar -->
+    <div class="sdash-trending" hidden>
+      <span class="sdash-trending-label">🔥 Trending</span>
+      <div class="sdash-trending-tags" id="trendingTags"></div>
+    </div>
+    <!-- ── TOURIST SPOTS MODULE ── -->
+    <div class="sdash-module active" id="modSpots">
+      <div class="mod-toolbar">
+        <div class="mod-search"><span>🔍</span><input aria-label="Search this module" type="text" id="searchSpots" placeholder="Search tourist spots…" oninput="filterModule('spots')"/></div>
+        <select class="mod-filter" id="filterSpotsCat" aria-label="Filter spots cat" onchange="filterModule('spots')"><option value="">All Categories</option><option>Nature</option><option>Heritage</option><option>Adventure</option><option>Beach</option><option>Mountains</option><option>Temple</option><option>Waterfall</option><option>Food</option><option>Offbeat</option></select>
+        <select class="mod-sort" id="sortSpots" aria-label="Sort spots" onchange="filterModule('spots')"><option value="new">Newest</option><option value="liked">Most Liked</option></select>
+        <button class="mod-add-btn" onclick="openModal('stateGem')">+ Add Spot</button>
+      </div>
+      <div class="mod-grid" id="modSpotsGrid"></div>
+    </div>
+    <!-- ── HIDDEN GEMS MODULE ── -->
+    <div class="sdash-module" id="modGems">
+      <div class="mod-toolbar">
+        <div class="mod-search"><span>🔍</span><input aria-label="Search this module" type="text" id="searchGems" placeholder="Search hidden gems…" oninput="filterModule('gems')"/></div>
+        <select class="mod-filter" id="filterGemsCat" aria-label="Filter gems cat" onchange="filterModule('gems')"><option value="">All Categories</option><option>Nature</option><option>Heritage</option><option>Adventure</option><option>Beach</option><option>Mountains</option><option>Food</option><option>Offbeat</option></select>
+        <select class="mod-sort" id="sortGems" aria-label="Sort gems" onchange="filterModule('gems')"><option value="new">Newest</option><option value="liked">Most Liked</option></select>
+        <button class="mod-add-btn" onclick="openModal('gem')">+ Add Gem</button>
+      </div>
+      <div class="mod-grid" id="modGemsGrid"></div>
+    </div>
+    <!-- ── TRAVEL PARTNERS MODULE ── -->
+    <div class="sdash-module" id="modPartners">
+      <div class="mod-toolbar">
+        <div class="mod-search"><span>🔍</span><input aria-label="Search this module" type="text" id="searchPartners" placeholder="Search travelers…" oninput="filterModule('partners')"/></div>
+        <select class="mod-filter" id="filterPartnersStyle" aria-label="Filter partners style" onchange="filterModule('partners')"><option value="">All Styles</option><option>Solo</option><option>Group</option><option>Family</option><option>Adventure</option><option>Budget</option><option>Luxury</option></select>
+        <select class="mod-sort" id="sortPartners" aria-label="Sort partners" onchange="filterModule('partners')"><option value="new">Newest</option><option value="date">By Date</option></select>
+        <button class="mod-add-btn" onclick="openModal('partner')">+ Add Profile</button>
+      </div>
+      <div class="mod-grid" id="modPartnersGrid"></div>
+    </div>
+    <!-- ── TRIP PLANS MODULE ── -->
+    <div class="sdash-module" id="modTrips">
+      <div class="mod-toolbar">
+        <div class="mod-search"><span>🔍</span><input aria-label="Search this module" type="text" id="searchTrips" placeholder="Search trip plans…" oninput="filterModule('trips')"/></div>
+        <select class="mod-filter" id="filterTripsStatus" aria-label="Filter trips status" onchange="filterModule('trips')"><option value="">All Status</option><option value="yes">Open</option><option value="no">Closed</option></select>
+        <select class="mod-sort" id="sortTrips" aria-label="Sort trips" onchange="filterModule('trips')"><option value="new">Newest</option><option value="date">By Start Date</option></select>
+        <button class="mod-add-btn" onclick="openModal('trip')">+ Create Trip</button>
+      </div>
+      <div class="mod-grid" id="modTripsGrid"></div>
+    </div>
+    <!-- ── STORIES MODULE ── -->
+    <div class="sdash-module" id="modStories">
+      <div class="mod-toolbar">
+        <div class="mod-search"><span>🔍</span><input aria-label="Search this module" type="text" id="searchStories" placeholder="Search stories…" oninput="filterModule('stories')"/></div>
+        <select class="mod-sort" id="sortStories" aria-label="Sort stories" onchange="filterModule('stories')"><option value="new">Newest</option><option value="liked">Most Liked</option></select>
+        <button class="mod-add-btn" onclick="openModal('story')">+ Share Story</button>
+      </div>
+      <div class="mod-grid" id="modStoriesGrid"></div>
+    </div>
+    <!-- Trending section -->
+    <div class="sdash-trending-section" id="trendingSection">
+      <div class="sdash-trending-title">🔥 Trending in <span id="trendingStateName">this state</span></div>
+      <div class="trending-grid" id="trendingGrid"></div>
+    </div>
+  </div>
+</section>
+
+<div class="terrain-divider" aria-hidden="true"><svg class="far-range" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="m0 39 115-21 108 14 165-25 136 23 128-16 96 18 155-21 92 9 140-17 104 25 101-12v55H0Z"/></svg><svg class="near-range" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="m0 40 135-6 116 13 198-20 151 12 167-16 159 22 113-15 135 9 144-13 122 13v25H0Z"/></svg></div><!-- FEATURES -->
+<section id="features">
+  <div class="section-header reveal">
+    <div class="section-label">What You Can Do</div>
+    <h2 class="section-title">Everything a Traveler Needs</h2>
+    <p class="section-sub">A community-first platform where every traveler contributes and discovers together.</p>
+  </div>
+  <div class="features-grid reveal">
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#ic-compass"/></svg></div>
+      <h3>Discover Destinations</h3>
+      <p>Explore hidden gems and tourist spots contributed by fellow travelers across every Indian state.</p>
+      <button class="add-btn" onclick="openModal('gem')">+ Add a Destination</button>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#ic-people"/></svg></div>
+      <h3>Find Travel Partners</h3>
+      <p>Connect with like-minded travelers. Contact trip creators and join their journeys across India.</p>
+      <button class="add-btn" onclick="openModal('partner')">+ Add Your Profile</button>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#ic-lens"/></svg></div>
+      <h3>Share with Photos</h3>
+      <p>Upload your travel photos with stories. Show the world what hidden places look like in real life.</p>
+      <button class="add-btn" onclick="openModal('story')">+ Share a Story</button>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#ic-book"/></svg></div>
+      <h3>Create Trip Plans</h3>
+      <p>Plan your trips, share location links, add contact info, and invite fellow travelers to join.</p>
+      <button class="add-btn" onclick="openModal('trip')">+ Create a Trip</button>
+    </div>
+  </div>
+</section>
+
+<!-- HIDDEN GEMS -->
+<section id="gems">
+  <div class="section-header-row reveal">
+    <div><div class="section-label">Community Contributed</div><h2 class="section-title">Hidden Gems</h2></div>
+    <button class="add-btn" onclick="openModal('gem')">+ Add a Hidden Gem</button>
+  </div>
+  <div class="gems-grid reveal" id="gemsGrid"></div>
+</section>
+
+<!-- ALL INDIA TOURIST SPOTS -->
+<section id="tourist-spots" style="background:var(--green-pale)">
+  <div class="section-header-row reveal">
+    <div><div class="section-label">📍 9000+ Destinations</div><h2 class="section-title">All India Tourist Spots</h2></div>
+    <select id="spotsStateFilter" aria-label="Filter tourist spots by state" class="mod-filter">
+      <option value="">All States</option>
+    </select>
+  </div>
+  <div id="places-container" class="gems-grid reveal"></div>
+  <div id="places-loading" style="text-align:center;padding:40px;color:var(--text-light);font-size:.95rem">⏳ Loading tourist spots…</div>
+  <div id="places-error" style="display:none;text-align:center;padding:40px;color:#c0392b;font-size:.9rem"></div>
+  <div id="places-loadmore" style="text-align:center;padding:20px;display:none">
+    <button onclick="loadMoreSpots()" class="add-btn">Load More Spots</button>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section id="partners">
+  <div class="section-header-row reveal">
+    <div><div class="section-label">Find Your Tribe</div><h2 class="section-title">Travel Partners</h2></div>
+    <button class="add-btn" onclick="openModal('partner')">+ Add Your Profile</button>
+  </div>
+  <div class="partners-grid reveal" id="partnersGrid"></div>
+</section>
+
+<!-- TRIPS -->
+<section id="trips">
+  <div class="section-header-row reveal">
+    <div><div class="section-label">Plan Together</div><h2 class="section-title">Trip Plans</h2></div>
+    <button class="add-btn" onclick="openModal('trip')">+ Create a Trip Plan</button>
+  </div>
+  <div class="trips-grid reveal" id="tripsGrid"></div>
+</section>
+
+<!-- STORIES -->
+<section id="stories">
+  <div class="section-header-row reveal">
+    <div><div class="section-label">Every Road Has a Story</div><h2 class="section-title">Travel Stories</h2></div>
+    <button class="add-btn" onclick="openModal('story')">+ Share Your Story</button>
+  </div>
+  <div class="stories-grid reveal" id="storiesGrid"></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-brand-logo">
+        <div class="nav-logo-icon"><svg class="icon" aria-hidden="true"><use href="#ic-ridge"/></svg></div>
+        <div class="footer-brand-text">Oru Trip Pokam<span>Shall We Go on a Trip?</span></div>
+      </div>
+      <p>A community-driven travel platform connecting travelers across India. Discover hidden places, find travel partners, and explore India together.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#states">Indian States</a></li>
+        <li><a href="#gems">Hidden Gems</a></li>
+        <li><a href="#trips">Trip Plans</a></li>
+        <li><a href="#partners">Travel Partners</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contribute</h4>
+      <ul>
+        <li><button type="button" onclick="openModal('gem')">Add a Hidden Gem</button></li>
+        <li><button type="button" onclick="openModal('partner')">Add Your Profile</button></li>
+        <li><button type="button" onclick="openModal('trip')">Create a Trip Plan</button></li>
+        <li><button type="button" onclick="openModal('story')">Share a Story</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Oru Trip Pokam.</p>
+    <p>"Discover Hidden Places. Find Travel Partners. Explore India Together."</p>
+  </div>
+<button class="all-link" style="background:none;border:0;color:#e7c896;cursor:pointer" onclick="openModal('credits')">Photography &amp; film credits</button></footer><div class="modal-overlay" id="creditsModal" role="dialog" aria-modal="true" aria-label="Photography and film credits"><div class="modal wide"><button class="modal-close" aria-label="Close dialog" onclick="closeModal('credits')">×</button><h2 class="modal-title">Photography &amp; film</h2><p class="modal-sub">Location photography from Wikimedia Commons. Photographs are cropped and graded in the layout. The bundled cover is an AI-generated illustration inspired by Kerala.</p><p class="modal-sub">Film · <a href="https://commons.wikimedia.org/wiki/File:Boat_floating_in_Alappuzha_canal,_Alappuzha,_Kerala.webm">Alappuzha canal, Kerala</a> by Subhashish Panigrahi · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p><p class="modal-sub"><a href="assets/location-credits.html" target="_blank" rel="noopener">All location photo credits</a></p><ul class="credits-list"><li><strong>Andaman and Nicobar Islands</strong><small><a href="https://commons.wikimedia.org/wiki/File:Radhanagar_Beach%2C_Havelock_Island%2C_Andaman%2C_India.jpg">Radhanagar Beach</a> · Mvbellad · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Andhra Pradesh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Gandhikota.jpg">Gandikota Gorge</a> · Andhra Sodarudu · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Arunachal Pradesh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Tawang_Monastery%2C_Tawang%2C_Arunachal_Pradesh.jpeg">Tawang Monastery</a> · Souvik warrior · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></li>
+<li><strong>Assam</strong><small><a href="https://commons.wikimedia.org/wiki/File:Indian_one-horned_rhinoceros_in_Kaziranga_National_Park.jpg">Kaziranga National Park</a> · Donvikro · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Bihar</strong><small><a href="https://commons.wikimedia.org/wiki/File:Mahabodhi_Temple%2C_Bodh_Gaya%2C_Bihar%2C_India.jpg">Mahabodhi Temple</a> · Shubhrojit Misra · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Chandigarh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Sunrise_over_Sukhna.jpg">Sukhna Lake</a> · Unpetitprole · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Chhattisgarh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Chitrakote_Falls%2C_Chhattisgarh.jpg">Chitrakote Falls</a> · Jashapd1 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Dadra and Nagar Haveli and Daman and Diu</strong><small><a href="https://commons.wikimedia.org/wiki/File:Vanganga_Lake%2C_Dadara_Garden_-_panoramio.jpg">Vanganga Lake</a> · Raman Patel · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></li>
+<li><strong>Delhi</strong><small><a href="https://commons.wikimedia.org/wiki/File:Humayun&#x27;s_Tomb_in_Delhi%2C_India.jpg">Humayun’s Tomb</a> · Kavaljeet Singh · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Goa</strong><small><a href="https://commons.wikimedia.org/wiki/File:Palolem_Beach_South_Goa.jpg">Palolem Beach</a> · Manas46951 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Gujarat</strong><small><a href="https://commons.wikimedia.org/wiki/File:The_White_Desert_in_Kutch%2C_the_great_rann_of_kutch.jpg">Great Rann of Kutch</a> · Ranjith Kumar Inbasekaran · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Haryana</strong><small><a href="https://commons.wikimedia.org/wiki/File:Brahma_Sarovar%2C_Kurukshetra.jpg">Brahma Sarovar</a> · आशीष_भटनागर · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></li>
+<li><strong>Himachal Pradesh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Key_Monastery%2C_Spiti_Valley%2C_Himachal_Pradesh.jpg">Key Monastery, Spiti</a> · Nitinkambo · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Jammu and Kashmir</strong><small><a href="https://commons.wikimedia.org/wiki/File:Sunset_at_Dal_Lake%2C_Srinagar.jpg">Dal Lake, Srinagar</a> · Pradeepkjoshi · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Jharkhand</strong><small><a href="https://commons.wikimedia.org/wiki/File:Dassam_waterfall.jpg">Dassam Falls</a> · Rupam Das · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Karnataka</strong><small><a href="https://commons.wikimedia.org/wiki/File:Hampi_chariot.jpg">Stone Chariot, Hampi</a> · Apadegal · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></li>
+<li><strong>Kerala</strong><small><a href="https://commons.wikimedia.org/wiki/File:Sun_rays_on_Munnar_Tea_Gardens.jpg">Munnar tea gardens</a> · Vajjarapu06 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Ladakh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Pangong_Tso_Lake%2C_Ladakh.jpg">Pangong Tso</a> · Atishayphotography · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></li>
+<li><strong>Lakshadweep</strong><small><a href="https://commons.wikimedia.org/wiki/File:Agatti_Island_Lakshadweep.jpg">Agatti Island</a> · Mdraghunath · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Madhya Pradesh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Entrance_to_Sanchi_stupa.jpg">Great Stupa, Sanchi</a> · cidfromkerala · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></li>
+<li><strong>Maharashtra</strong><small><a href="https://commons.wikimedia.org/wiki/File:Gateway_Of_India%2C_Mumbai%2C_Maharashtra.jpg">Gateway of India, Mumbai</a> · Kakarrote · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Manipur</strong><small><a href="https://commons.wikimedia.org/wiki/File:A_view_of_Loktak_Lake.jpg">Loktak Lake</a> · Wang Tensu · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Meghalaya</strong><small><a href="https://commons.wikimedia.org/wiki/File:Double_decker_living_root_bridge_at_Meghalaya.jpg">Nongriat root bridge</a> · Arup619pal · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Mizoram</strong><small><a href="https://commons.wikimedia.org/wiki/File:Aizawl_View_Point%2C_Mizoram.jpg">Aizawl</a> · BhuyanBhaskar · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></li>
+<li><strong>Nagaland</strong><small><a href="https://commons.wikimedia.org/wiki/File:Photograph_of_Dzukou_Valley_in_Manipur-Nagaland_border_by_Saurabh_Sawant.jpg">Dzüko Valley</a> · Saurabhsawantphoto · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Odisha</strong><small><a href="https://commons.wikimedia.org/wiki/File:Stone_wheel_engraved_in_the_13th_century_built_Konark_Sun_Temple_in_Orissa%2C_India.jpg">Konark Sun Temple</a> · Subhrajyoti07 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Puducherry</strong><small><a href="https://commons.wikimedia.org/wiki/File:Pondicherry_Early_Morning.jpg">Promenade Beach</a> · Shaan · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Punjab</strong><small><a href="https://commons.wikimedia.org/wiki/File:The_Golden_temple_of_Punjab_Amritsar.jpg">Golden Temple, Amritsar</a> · Anamika.004*21 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></small></li>
+<li><strong>Rajasthan</strong><small><a href="https://commons.wikimedia.org/wiki/File:Front_view_of_Hawa_Mahal.jpg">Hawa Mahal, Jaipur</a> · Brainwavewizard · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Sikkim</strong><small><a href="https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake%2C_Sikkim_%2C_India.jpg">Gurudongmar Lake</a> · Robin S Kishore · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Tamil Nadu</strong><small><a href="https://commons.wikimedia.org/wiki/File:Shore_Temple%2C_Mahabalipuram%2C_Tamil_Nadu.jpg">Shore Temple, Mamallapuram</a> · I.mhr · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Telangana</strong><small><a href="https://commons.wikimedia.org/wiki/File:Charminar_in_Hyderabad%2C_Telangana%2C_India%2C_photographed_on_9_July_2026_01.jpg">Charminar, Hyderabad</a> · Dev Jadiya · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Tripura</strong><small><a href="https://commons.wikimedia.org/wiki/File:Neer_Mahal_Palace%2C_Tripura.jpg">Neermahal</a> · Abhijit1989 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Uttar Pradesh</strong><small><a href="https://commons.wikimedia.org/wiki/File:Reflection_of_the_great_Taj_Mahal%2C_Agra.jpg">Taj Mahal, Agra</a> · Shahriar Amin Fahim247 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>Uttarakhand</strong><small><a href="https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park%2C_Uttarakhand%2C_India.jpg">Valley of Flowers</a> · Rohit Sharma · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+<li><strong>West Bengal</strong><small><a href="https://commons.wikimedia.org/wiki/File:Darjeeling-tea-plantation.jpg">Darjeeling tea country</a> · Tanmoy281 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></li>
+</ul></div></div>
+
+<div id="otp-toast" role="status" aria-live="polite"></div>
+
+<!-- FLOATING ACTION BUTTONS -->
+<div class="fab-cluster" id="fabCluster">
+  <div class="fab-items">
+    <div class="fab-item" onclick="openModal('story');toggleFab()">
+      <span class="fab-item-label">Share Story</span>
+      <button class="fab-item-btn" style="background:#9c27b0;color:#fff">📖</button>
+    </div>
+    <div class="fab-item" onclick="openModal('trip');toggleFab()">
+      <span class="fab-item-label">Create Trip Plan</span>
+      <button class="fab-item-btn" style="background:var(--green);color:#fff">🗺️</button>
+    </div>
+    <div class="fab-item" onclick="openModal('partner');toggleFab()">
+      <span class="fab-item-label">Add Travel Partner</span>
+      <button class="fab-item-btn" style="background:#0288d1;color:#fff">🤝</button>
+    </div>
+    <div class="fab-item" onclick="openModal('gem');toggleFab()">
+      <span class="fab-item-label">Add Hidden Gem</span>
+      <button class="fab-item-btn" style="background:var(--gold);color:var(--green)">💎</button>
+    </div>
+    <div class="fab-item" onclick="openModal('stateGem');toggleFab()">
+      <span class="fab-item-label">Add Tourist Spot</span>
+      <button class="fab-item-btn" style="background:var(--terra);color:#fff">📍</button>
+    </div>
+  </div>
+  <button class="fab-main" onclick="toggleFab()" id="fabBtn" aria-label="Contribution menu" aria-expanded="false">＋</button>
+</div>
+
+<!-- ═══════════════ MODALS ═══════════════ -->
+
+<!-- LOGIN MODAL -->
+<div class="modal-overlay" id="loginModal" role="dialog" aria-modal="true" aria-label="Account">
+  <div class="modal">
+    <button aria-label="Close dialog" class="modal-close" onclick="closeModal('login')">✕</button>
+    <div id="loginView">
+      <h2 class="modal-title">👋 Welcome Back</h2>
+      <p class="modal-sub">Login to your account</p>
+      <div class="form-group"><label for="li-email">Email *</label><input type="email" id="li-email" placeholder="your@email.com"/></div>
+      <div class="form-group"><label for="li-pass">Password *</label><input type="password" id="li-pass" placeholder="Your password"/></div>
+      <button class="submit-btn" onclick="doLogin()">Login</button>
+      <div class="auth-switch"><button type="button" onclick="showView('forgotView')">Forgot Password?</button></div>
+      <div class="divider">or</div>
+      <div class="auth-switch">Don't have an account? <button type="button" onclick="showView('signupView')">Sign Up</button></div>
+    </div>
+    <div id="signupView" style="display:none">
+      <h2 class="modal-title">🌏 Join the Community</h2>
+      <p class="modal-sub">Create your free account</p>
+      <div class="form-row">
+        <div class="form-group"><label for="su-fname">First Name *</label><input type="text" id="su-fname" placeholder="First name"/></div>
+        <div class="form-group"><label for="su-lname">Last Name *</label><input type="text" id="su-lname" placeholder="Last name"/></div>
+      </div>
+      <div class="form-group"><label for="su-email">Email *</label><input type="email" id="su-email" placeholder="your@email.com"/></div>
+      <div class="form-group"><label for="su-pass">Password *</label><input type="password" id="su-pass" placeholder="Min 6 characters"/></div>
+      <div class="form-group"><label for="su-pass2">Confirm Password *</label><input type="password" id="su-pass2" placeholder="Repeat password"/></div>
+      <button class="submit-btn" onclick="doSignup()">Create Account</button>
+      <div class="auth-switch">Already have an account? <button type="button" onclick="showView('loginView')">Login</button></div>
+    </div>
+    <div id="forgotView" style="display:none">
+      <h2 class="modal-title">🔑 Reset Password</h2>
+      <p class="modal-sub">Enter your email to reset your password</p>
+      <div class="form-group"><label for="fp-email">Email *</label><input type="email" id="fp-email" placeholder="your@email.com"/></div>
+      <button class="submit-btn" onclick="doForgot()">Send Reset Link</button>
+      <div class="auth-switch"><button type="button" onclick="showView('loginView')">← Back to Login</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- GEM MODAL -->
+<div class="modal-overlay" id="gemModal" role="dialog" aria-modal="true" aria-label="Add a hidden gem">
+  <div class="modal">
+    <button aria-label="Close dialog" class="modal-close" onclick="closeModal('gem')">✕</button>
+    <h2 class="modal-title">🌟 Add a Hidden Gem</h2>
+    <p class="modal-sub">Share a secret place — with photos!</p>
+    <div class="form-group"><label for="gm-name">Place Name *</label><input type="text" id="gm-name" placeholder="e.g. Kolukkumalai Tea Estate"/></div>
+    <div class="form-row">
+      <div class="form-group"><label for="gm-state">State *</label><select id="gm-state"><option value="">Select State</option></select></div>
+      <div class="form-group"><label for="gm-cat">Category *</label><select id="gm-cat"><option value="">Select</option><option>Nature</option><option>Heritage</option><option>Adventure</option><option>Food</option><option>Offbeat</option><option>Beach</option><option>Mountains</option></select></div>
+    </div>
+    <div class="form-group"><label for="gm-desc">Description *</label><textarea id="gm-desc" placeholder="Tell us about this hidden gem..."></textarea></div>
+    <div class="form-group"><label for="gm-maplink">📍 Google Maps Link</label><input type="url" id="gm-maplink" placeholder="Paste Google Maps link for exact location"/></div>
+    <div class="form-group">
+      <label>Upload Photo</label>
+      <div class="photo-upload-area" id="gemUploadArea">
+        <input type="file" id="gm-photo-file" accept="image/*" onchange="previewPhoto(this,'gemPreview')"/>
+        <div class="upload-icon">📷</div>
+        <div class="upload-text">Click to upload a photo from your device</div>
+        <div class="upload-progress" id="gemUploadProgress">⏳ Processing...</div>
+      </div>
+      <img id="gemPreview" class="photo-preview" alt="Preview"/>
+    </div>
+    <div class="form-group"><label for="gm-who">Your Name *</label><input type="text" id="gm-who" placeholder="Your name"/></div>
+    <button class="submit-btn" id="gemSubmitBtn" onclick="submitGem()">🌟 Add Hidden Gem</button>
+  </div>
+</div>
+
+<!-- PARTNER MODAL -->
+<div class="modal-overlay" id="partnerModal" role="dialog" aria-modal="true" aria-label="Add profile">
+  <div class="modal">
+    <button aria-label="Close dialog" class="modal-close" onclick="closeModal('partner')">✕</button>
+    <h2 class="modal-title">🤝 Add Your Profile</h2>
+    <p class="modal-sub">Connect with fellow travelers</p>
+    <div class="form-group"><label for="pm-name">Your Name *</label><input type="text" id="pm-name" placeholder="Your full name"/></div>
+    <div class="form-row">
+      <div class="form-group"><label for="pm-style">Travel Style *</label><select id="pm-style"><option value="">Select</option><option>Solo</option><option>Group</option><option>Family</option><option>Adventure</option><option>Budget</option><option>Luxury</option></select></div>
+      <div class="form-group"><label for="pm-date">Travel Date *</label><input type="date" id="pm-date"/></div>
+    </div>
+    <div class="form-group"><label for="pm-dest">Upcoming Destination *</label><input type="text" id="pm-dest" placeholder="e.g. Manali, Himachal Pradesh"/></div>
+    <div class="form-group"><label for="pm-bio">Short Bio *</label><textarea id="pm-bio" placeholder="Tell other travelers about yourself..."></textarea></div>
+    <div class="form-group"><label for="pm-contact">Contact (Email / Phone / Instagram) *</label><input type="text" id="pm-contact" placeholder="e.g. yourname@email.com or @instagram"/></div>
+    <button class="submit-btn" onclick="submitPartner()">🤝 Add My Profile</button>
+  </div>
+</div>
+
+<!-- TRIP MODAL -->
+<div class="modal-overlay" id="tripModal" role="dialog" aria-modal="true" aria-label="Create a trip">
+  <div class="modal wide">
+    <button aria-label="Close dialog" class="modal-close" onclick="closeModal('trip')">✕</button>
+    <h2 class="modal-title">🗺️ Create a Trip Plan</h2>
+    <p class="modal-sub">Share your trip and find travel partners</p>
+    <div class="form-group"><label for="tm-name">Trip Name *</label><input type="text" id="tm-name" placeholder="e.g. Rajasthan Desert Road Trip"/></div>
+    <div class="form-group"><label for="tm-dest">Destination *</label><input type="text" id="tm-dest" placeholder="Where are you going?"/></div>
+    <div class="form-row">
+      <div class="form-group"><label for="tm-start">Start Date *</label><input type="date" id="tm-start"/></div>
+      <div class="form-group"><label for="tm-end">End Date *</label><input type="date" id="tm-end"/></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label for="tm-num">No. of Travelers *</label><input type="number" id="tm-num" min="1" placeholder="4"/></div>
+      <div class="form-group"><label for="tm-open">Open to Partners? *</label><select id="tm-open"><option value="">Select</option><option value="yes">Yes, welcome!</option><option value="no">No, closed</option></select></div>
+    </div>
+    <div class="form-group"><label for="tm-desc">Description *</label><textarea id="tm-desc" placeholder="Share itinerary, budget, vibe..."></textarea></div>
+    <div class="form-group"><label for="tm-maplink">📍 Location / Map Link</label><input type="url" id="tm-maplink" placeholder="Paste Google Maps or any location link"/></div>
+    <div class="contact-info-box">
+      <p>📬 Your Contact Information (visible to interested travelers)</p>
+      <div class="form-row">
+        <div class="form-group" style="margin-bottom:0"><label for="tm-who">Your Name *</label><input type="text" id="tm-who" placeholder="Your name"/></div>
+        <div class="form-group" style="margin-bottom:0"><label for="tm-phone">Phone / WhatsApp</label><input type="text" id="tm-phone" placeholder="+91 XXXXX XXXXX"/></div>
+      </div>
+      <div class="form-group" style="margin-top:12px;margin-bottom:0"><label for="tm-email">Email</label><input type="email" id="tm-email" placeholder="your@email.com"/></div>
+    </div>
+    <button class="submit-btn" onclick="submitTrip()">🗺️ Create Trip Plan</button>
+  </div>
+</div>
+
+<!-- STORY MODAL -->
+<div class="modal-overlay" id="storyModal" role="dialog" aria-modal="true" aria-label="Share a story">
+  <div class="modal">
+    <button aria-label="Close dialog" class="modal-close" onclick="closeModal('story')">✕</button>
+    <h2 class="modal-title">📸 Share Your Story</h2>
+    <p class="modal-sub">Inspire travelers — upload a photo from your journey!</p>
+    <div class="form-row">
+      <div class="form-group"><label for="sm-name">Your Name *</label><input type="text" id="sm-name" placeholder="Your name"/></div>
+      <div class="form-group"><label for="sm-place">Place Visited *</label><input type="text" id="sm-place" placeholder="e.g. Spiti Valley"/></div>
+    </div>
+    <div class="form-group">
+      <label>Upload Travel Photo</label>
+      <div class="photo-upload-area" id="storyUploadArea">
+        <input type="file" id="sm-photo-file" accept="image/*" onchange="previewPhoto(this,'storyPreview')"/>
+        <div class="upload-icon">🌄</div>
+        <div class="upload-text">Upload your travel photo</div>
+        <div class="upload-progress" id="storyUploadProgress">⏳ Processing...</div>
+      </div>
+      <img id="storyPreview" class="photo-preview" alt="Preview"/>
+    </div>
+    <div class="form-group"><label for="sm-story">Your Story *</label><textarea id="sm-story" placeholder="Tell us about your experience..." style="min-height:100px"></textarea></div>
+    <div class="form-group"><label for="sm-tip">Travel Tip (optional)</label><input type="text" id="sm-tip" placeholder="One useful tip for other travelers..."/></div>
+    <button class="submit-btn" id="storySubmitBtn" onclick="submitStory()">📸 Share My Story</button>
+  </div>
+</div>
+
+<!-- STATE SPOT MODAL -->
+<div class="modal-overlay" id="stateGemModal" role="dialog" aria-modal="true" aria-label="Add a tourist spot">
+  <div class="modal">
+    <button aria-label="Close dialog" class="modal-close" onclick="closeModal('stateGem')">✕</button>
+    <h2 class="modal-title" id="sgTitle">+ Add Tourist Spot</h2>
+    <p class="modal-sub">Share a spot with photos, location & travel info</p>
+    <div class="form-group"><label for="sg-state">State or territory</label><select id="sg-state"><option value="">Select a state</option></select></div>
+<div class="form-group"><label for="sg-name">Spot Name *</label><input type="text" id="sg-name" placeholder="Name of the place"/></div>
+    <div class="form-row">
+      <div class="form-group"><label for="sg-cat">Category *</label><select id="sg-cat"><option value="">Select</option><option>Nature</option><option>Heritage</option><option>Adventure</option><option>Food</option><option>Offbeat</option><option>Beach</option><option>Mountains</option><option>Temple</option><option>Waterfall</option></select></div>
+      <div class="form-group"><label for="sg-loc">Location / Area *</label><input type="text" id="sg-loc" placeholder="e.g. 15km from Mysore"/></div>
+    </div>
+    <div class="form-group"><label for="sg-desc">Description *</label><textarea id="sg-desc" placeholder="Describe this tourist spot..."></textarea></div>
+    <div class="form-group"><label for="sg-travel">Travel Information</label><input type="text" id="sg-travel" placeholder="Best time to visit, how to reach, entry fee..."/></div>
+    <div class="form-group"><label for="sg-maplink">📍 Google Maps Link</label><input type="url" id="sg-maplink" placeholder="Paste Google Maps link for exact location"/></div>
+    <div class="form-group">
+      <label>Upload Photo</label>
+      <div class="photo-upload-area" id="sgUploadArea">
+        <input type="file" id="sg-photo-file" accept="image/*" onchange="previewPhoto(this,'sgPreview')"/>
+        <div class="upload-icon">📷</div>
+        <div class="upload-text">Upload a photo of this spot</div>
+        <div class="upload-progress" id="sgUploadProgress">⏳ Processing...</div>
+      </div>
+      <img id="sgPreview" class="photo-preview" alt="Preview"/>
+    </div>
+    <div class="form-group"><label for="sg-who">Your Name *</label><input type="text" id="sg-who" placeholder="Your name"/></div>
+    <button class="submit-btn" id="sgSubmitBtn" onclick="submitStateSpot()">🌟 Add Tourist Spot</button>
+  </div>
+</div>
+
+<!-- CONTACT TRIP MODAL -->
+<div class="modal-overlay" id="contactTripModal" role="dialog" aria-modal="true" aria-label="Contact the trip organiser">
+  <div class="modal">
+    <button aria-label="Close dialog" class="modal-close" onclick="closeModal('contactTrip')">✕</button>
+    <h2 class="modal-title">✉️ Contact as Travel Partner</h2>
+    <p class="modal-sub">Write an introduction to send using the contact details provided.</p>
+    <div class="contact-modal-info" id="contactTripInfo"></div>
+    <div class="form-group"><label for="ct-name">Your Name *</label><input type="text" id="ct-name" placeholder="Your name"/></div>
+    <div class="form-group"><label for="ct-contact">Your Contact *</label><input type="text" id="ct-contact" placeholder="Email or phone"/></div>
+    <div class="form-group"><label for="ct-msg">Message *</label><textarea id="ct-msg" placeholder="Introduce yourself and why you'd like to join this trip..."></textarea></div>
+    <button class="submit-btn" onclick="submitContactTrip()">Prepare introduction</button><div class="form-group" id="contactDraft" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="spotDetailModal" role="dialog" aria-modal="true" aria-labelledby="spotDetailTitle" inert>
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="Close spot details" onclick="closeModal('spotDetail')">×</button>
+    <div class="spot-art spot-detail-head"><div id="spotDetailPhoto" class="tile-media"></div><span class="poster-shade"></span>
+      <span id="spotDetailCategory" class="tile-kicker"></span><h2 id="spotDetailTitle"></h2>
+    </div>
+    <div class="spot-detail-body">
+      <p class="photo-credit" id="spotDetailPhotoCredit" hidden></p>
+      <p id="spotDetailPlace" class="gem-state"></p><p id="spotDetailDescription"></p>
+      <section id="spotDetailTravelBlock" style="padding:0"><h3>Travel information</h3><p id="spotDetailTravel"></p></section>
+      <p id="spotDetailCredit" class="gem-contrib"></p>
+      <a id="spotDetailMap" class="trip-map-link" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+    </div>
+  </div>
+</div>
+<script src="assets/spot-photos.js"></script>
+<script type="module">
+const firebaseConfig = {
+  apiKey:            "AIzaSyBhmrmiINEvKI2lIrKKgvCw41v5ru2xC6Y",
+  authDomain:        "oru-trip-pokam-undo.firebaseapp.com",
+  projectId:         "oru-trip-pokam-undo",
+  storageBucket:     "oru-trip-pokam-undo.firebasestorage.app",
+  messagingSenderId: "635939061786",
+  appId:             "1:635939061786:web:8ce57c77e91fd2927051a3",
+  measurementId:     "G-8ZMY45FWEQ"
+};
+// Keep the existing Firebase project and Cloudinary preset. Cloud SDKs are loaded
+// independently so a network or auth outage cannot prevent the static guide opening.
+let app, auth, db, currentUser=null, cloudApi=null, cloudTask=null;
+const feeds=['gems','partners','trips','stories','spots'];
+function feedMessage(name,text) {
+  if(name==='spots')return;
+  const box=byId(name+'Grid');
+  box.textContent='';
+  const p=document.createElement('p');p.className='empty-state';p.textContent=text;
+  const retry=document.createElement('button');retry.className='add-btn';retry.type='button';retry.textContent='Reconnect';
+  retry.onclick=()=>location.reload();p.append(document.createElement('br'),retry);box.append(p);
+}
+function connectCloud(){
+  if(cloudTask)return cloudTask;
+  cloudTask=(async()=>{
+    const base='https://www.gstatic.com/firebasejs/12.14.0/';
+    const [core,a,f]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-firestore.js')]);
+    app=core.initializeApp(firebaseConfig);auth=a.getAuth(app);db=f.getFirestore(app);
+    cloudApi={...a,...f};
+    a.onAuthStateChanged(auth,user=>{
+      currentUser=user;updateNavUser();
+      if(!listenersStarted){listenersStarted=true;startListeners()}
+      else{renderGems();renderPartners();renderTrips();renderStories();refreshDashboard()}
+    });
+    import(base+'firebase-analytics.js').then(async m=>{if(await m.isSupported())m.getAnalytics(app)}).catch(()=>{});
+    return cloudApi;
+  })().catch(()=>{
+    cloudTask=null;feeds.forEach(name=>feedMessage(name,'Community posts are temporarily unavailable. '));
+    throw Error('The community service could not connect. Please try again.');
+  });
+  return cloudTask;
+}
+let listenersStarted=false;
+function startListeners(){
+  const {onSnapshot,query,collection,orderBy}=cloudApi;
+  const setRows={
+    gems:rows=>{gems=rows;renderGems()},partners:rows=>{partners=rows;renderPartners();animateCount(byId('travelersCount'),rows.length)},
+    trips:rows=>{trips=rows;renderTrips()},stories:rows=>{stories=rows;renderStories()},spots:rows=>{
+      spots=rows;const counts=new Map();
+      for(const spot of rows)counts.set(spot.state,(counts.get(spot.state)||0)+1);
+      for(const el of document.querySelectorAll('[data-count-for]')){
+        const state=el.dataset.countFor;el.textContent=(ATLAS[state].count+(counts.get(state)||0))+' spots';
+      }
+    }
+  };
+  feeds.forEach(name=>onSnapshot(query(collection(db,name),orderBy('createdAt','desc')),snap=>{
+    setRows[name](snap.docs.map(d=>({...d.data(),id:d.id})));refreshDashboard();
+  },()=>feedMessage(name,'This community feed could not load. ')));
+}
+async function fsAdd(col,data){
+  const f=await connectCloud();
+  return f.addDoc(f.collection(db,col),{...data,uid:currentUser?currentUser.uid:null,createdAt:f.serverTimestamp()});
+}
+async function fsDel(col,id){
+  const f=await connectCloud();await f.deleteDoc(f.doc(db,col,id));
+}
+
+
+const CLOUDINARY_CLOUD_NAME  = 'do7f7pvbc';       // e.g. 'dxyz1abc2'
+const CLOUDINARY_UPLOAD_PRESET = 'orutrip_unsigned'; // e.g. 'orutrip_unsigned'
+
+async function uploadToCloudinary(file, progressId) {
+  if (!file) return '';
+  const prog = document.getElementById(progressId);
+  if (prog) { prog.style.display = 'block'; prog.textContent = '⏳ Uploading photo...'; }
+  const formData = new FormData();
+  formData.append('file', file);
+  formData.append('upload_preset', CLOUDINARY_UPLOAD_PRESET);
+  formData.append('folder', 'orutrippokam');
+  try {
+    const res  = await fetch(`https://api.cloudinary.com/v1_1/${CLOUDINARY_CLOUD_NAME}/image/upload`, { method:'POST', body:formData });
+    const data = await res.json();
+    if (prog) prog.style.display = 'none';
+    if (data.secure_url) return data.secure_url;
+    console.error('Cloudinary error:', data);
+    toast('⚠️ Photo upload failed. Saving without photo.');
+    return '';
+  } catch (err) {
+    if (prog) prog.style.display = 'none';
+    console.error('Upload error:', err);
+    toast('⚠️ Photo upload failed. Saving without photo.');
+    return '';
+  }
+}
+
+// ═══════ FIRESTORE ═══════
+// Destination photography (including credits) and guidebook facts are keyed by the
+// original state names. Point image/card at local WebPs to take control of hosting.
+const ATLAS = {
+  "Andhra Pradesh": {
+    "image": "assets/location/region-andhra-pradesh.webp",
+    "card": "assets/location/region-andhra-pradesh-card.webp",
+    "scene": "Gandikota Gorge",
+    "display": "Andhra Pradesh",
+    "tag": "Temples & Spice",
+    "kind": "Mountains",
+    "region": "South India",
+    "count": 250,
+    "file": "Andhra_Pradesh",
+    "season": "October to March",
+    "seasonPlace": "Tirumala Venkateswara Temple",
+    "matches": [
+      "Gandikota Gorge"
+    ]
+  },
+  "Arunachal Pradesh": {
+    "image": "assets/location/region-arunachal-pradesh.webp",
+    "card": "assets/location/region-arunachal-pradesh-card.webp",
+    "scene": "Tawang Monastery",
+    "display": "Arunachal Pradesh",
+    "tag": "Frontier Peaks",
+    "kind": "Heritage",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Arunachal_Pradesh",
+    "season": "Winter months (Dec-Feb)",
+    "seasonPlace": "Tawang Monastery",
+    "matches": [
+      "Tawang Monastery"
+    ]
+  },
+  "Assam": {
+    "image": "assets/location/region-assam.webp",
+    "card": "assets/location/region-assam-card.webp",
+    "scene": "Kaziranga National Park",
+    "display": "Assam",
+    "tag": "Tea Gardens",
+    "kind": "Nature",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Assam",
+    "season": "Year-round",
+    "seasonPlace": "Kaziranga National Park",
+    "matches": [
+      "Kaziranga National Park"
+    ]
+  },
+  "Bihar": {
+    "image": "assets/location/region-bihar.webp",
+    "card": "assets/location/region-bihar-card.webp",
+    "scene": "Mahabodhi Temple",
+    "display": "Bihar",
+    "tag": "Ancient Heritage",
+    "kind": "Heritage",
+    "region": "East India",
+    "count": 250,
+    "file": "Bihar",
+    "season": "September to November",
+    "seasonPlace": "Bodh Gaya",
+    "matches": [
+      "Mahabodhi Temple"
+    ]
+  },
+  "Chhattisgarh": {
+    "image": "assets/location/region-chhattisgarh.webp",
+    "card": "assets/location/region-chhattisgarh-card.webp",
+    "scene": "Chitrakote Falls",
+    "display": "Chhattisgarh",
+    "tag": "Tribal Culture",
+    "kind": "Lake",
+    "region": "Central India",
+    "count": 250,
+    "file": "Chhattisgarh",
+    "season": "April to June",
+    "seasonPlace": "Chitrakote Waterfall",
+    "matches": [
+      "Chitrakote Falls"
+    ]
+  },
+  "Goa": {
+    "image": "assets/location/region-goa.webp",
+    "card": "assets/location/region-goa-card.webp",
+    "scene": "Palolem Beach",
+    "display": "Goa",
+    "tag": "Beaches & Fiestas",
+    "kind": "Lake",
+    "region": "West India",
+    "count": 250,
+    "file": "Goa",
+    "season": "October to March",
+    "seasonPlace": "Baga Beach",
+    "matches": [
+      "Palolem Beach"
+    ]
+  },
+  "Gujarat": {
+    "image": "assets/location/region-gujarat.webp",
+    "card": "assets/location/region-gujarat-card.webp",
+    "scene": "Great Rann of Kutch",
+    "display": "Gujarat",
+    "tag": "Lions & Salt Flats",
+    "kind": "Mountains",
+    "region": "West India",
+    "count": 250,
+    "file": "Gujarat",
+    "season": "April to June",
+    "seasonPlace": "Somnath Temple",
+    "matches": [
+      "Great Rann of Kutch"
+    ]
+  },
+  "Haryana": {
+    "image": "assets/location/region-haryana.webp",
+    "card": "assets/location/region-haryana-card.webp",
+    "scene": "Brahma Sarovar",
+    "display": "Haryana",
+    "tag": "Golden Harvests",
+    "kind": "Lake",
+    "region": "North India",
+    "count": 250,
+    "file": "Haryana",
+    "season": "July to September",
+    "seasonPlace": "Kurukshetra",
+    "matches": [
+      "Brahma Sarovar"
+    ]
+  },
+  "Himachal Pradesh": {
+    "image": "assets/location/region-himachal-pradesh.webp",
+    "card": "assets/location/region-himachal-pradesh-card.webp",
+    "scene": "Key Monastery, Spiti",
+    "display": "Himachal Pradesh",
+    "tag": "Snow Peaks",
+    "kind": "Heritage",
+    "region": "North India",
+    "count": 250,
+    "file": "Himachal_Pradesh",
+    "season": "December to March",
+    "seasonPlace": "Shimla",
+    "matches": [
+      "Key Monastery, Spiti",
+      "Key Monastery",
+      "Ki Monastery"
+    ]
+  },
+  "Jharkhand": {
+    "image": "assets/location/region-jharkhand.webp",
+    "card": "assets/location/region-jharkhand-card.webp",
+    "scene": "Dassam Falls",
+    "display": "Jharkhand",
+    "tag": "Waterfalls & Forests",
+    "kind": "Lake",
+    "region": "East India",
+    "count": 250,
+    "file": "Jharkhand",
+    "season": "October to March",
+    "seasonPlace": "Baidyanath Temple",
+    "matches": [
+      "Dassam Falls"
+    ]
+  },
+  "Karnataka": {
+    "image": "assets/location/region-karnataka.webp",
+    "card": "assets/location/region-karnataka-card.webp",
+    "scene": "Stone Chariot, Hampi",
+    "display": "Karnataka",
+    "tag": "Palaces & Coffee",
+    "kind": "Heritage",
+    "region": "South India",
+    "count": 250,
+    "file": "Karnataka",
+    "season": "October to March",
+    "seasonPlace": "Mysore Palace",
+    "matches": [
+      "Stone Chariot, Hampi",
+      "Stone Chariot"
+    ]
+  },
+  "Kerala": {
+    "image": "assets/location/region-kerala.webp",
+    "card": "assets/location/region-kerala-card.webp",
+    "scene": "Munnar tea gardens",
+    "display": "Kerala",
+    "tag": "Backwaters & Spice",
+    "kind": "Nature",
+    "region": "South India",
+    "count": 250,
+    "file": "Kerala",
+    "season": "November to February",
+    "seasonPlace": "Alleppey Backwaters",
+    "matches": [
+      "Munnar tea gardens",
+      "Munnar"
+    ]
+  },
+  "Madhya Pradesh": {
+    "image": "assets/location/region-madhya-pradesh.webp",
+    "card": "assets/location/region-madhya-pradesh-card.webp",
+    "scene": "Great Stupa, Sanchi",
+    "display": "Madhya Pradesh",
+    "tag": "Tigers & Temples",
+    "kind": "Heritage",
+    "region": "Central India",
+    "count": 250,
+    "file": "Madhya_Pradesh",
+    "season": "April to June",
+    "seasonPlace": "Khajuraho Temples",
+    "matches": [
+      "Great Stupa, Sanchi"
+    ]
+  },
+  "Maharashtra": {
+    "image": "assets/location/region-maharashtra.webp",
+    "card": "assets/location/region-maharashtra-card.webp",
+    "scene": "Gateway of India, Mumbai",
+    "display": "Maharashtra",
+    "tag": "Forts & Beaches",
+    "kind": "Heritage",
+    "region": "West India",
+    "count": 250,
+    "file": "Maharashtra",
+    "season": "September to November",
+    "seasonPlace": "Gateway of India",
+    "matches": [
+      "Gateway of India, Mumbai",
+      "Gateway of India"
+    ]
+  },
+  "Manipur": {
+    "image": "assets/location/region-manipur.webp",
+    "card": "assets/location/region-manipur-card.webp",
+    "scene": "Loktak Lake",
+    "display": "Manipur",
+    "tag": "Arts & Lakes",
+    "kind": "Lake",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Manipur",
+    "season": "December to March",
+    "seasonPlace": "Loktak Lake",
+    "matches": [
+      "Loktak Lake"
+    ]
+  },
+  "Meghalaya": {
+    "image": "assets/location/region-meghalaya.webp",
+    "card": "assets/location/region-meghalaya-card.webp",
+    "scene": "Nongriat root bridge",
+    "display": "Meghalaya",
+    "tag": "Living Root Bridges",
+    "kind": "Nature",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Meghalaya",
+    "season": "October to February",
+    "seasonPlace": "Cherrapunji",
+    "matches": [
+      "Nongriat root bridge"
+    ]
+  },
+  "Mizoram": {
+    "image": "assets/location/region-mizoram.webp",
+    "card": "assets/location/region-mizoram-card.webp",
+    "scene": "Aizawl",
+    "display": "Mizoram",
+    "tag": "Blue Mountains",
+    "kind": "Mountains",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Mizoram",
+    "season": "December to March",
+    "seasonPlace": "Aizawl",
+    "matches": [
+      "Aizawl"
+    ]
+  },
+  "Nagaland": {
+    "image": "assets/location/region-nagaland.webp",
+    "card": "assets/location/region-nagaland-card.webp",
+    "scene": "Dzüko Valley",
+    "display": "Nagaland",
+    "tag": "Tribal Festivals",
+    "kind": "Mountains",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Nagaland",
+    "season": "July to September",
+    "seasonPlace": "Hornbill Festival",
+    "matches": [
+      "Dzüko Valley"
+    ]
+  },
+  "Odisha": {
+    "image": "assets/location/region-odisha.webp",
+    "card": "assets/location/region-odisha-card.webp",
+    "scene": "Konark Sun Temple",
+    "display": "Odisha",
+    "tag": "Temples & Tribes",
+    "kind": "Heritage",
+    "region": "East India",
+    "count": 250,
+    "file": "Odisha",
+    "season": "April to June",
+    "seasonPlace": "Puri Jagannath Temple",
+    "matches": [
+      "Konark Sun Temple"
+    ]
+  },
+  "Punjab": {
+    "image": "assets/location/region-punjab.webp",
+    "card": "assets/location/region-punjab-card.webp",
+    "scene": "Golden Temple, Amritsar",
+    "display": "Punjab",
+    "tag": "Land of Five Rivers",
+    "kind": "Heritage",
+    "region": "North India",
+    "count": 250,
+    "file": "Punjab",
+    "season": "November to February",
+    "seasonPlace": "Golden Temple",
+    "matches": [
+      "Golden Temple, Amritsar",
+      "Golden Temple"
+    ]
+  },
+  "Rajasthan": {
+    "image": "assets/location/region-rajasthan.webp",
+    "card": "assets/location/region-rajasthan-card.webp",
+    "scene": "Hawa Mahal, Jaipur",
+    "display": "Rajasthan",
+    "tag": "Deserts & Forts",
+    "kind": "Heritage",
+    "region": "North India",
+    "count": 250,
+    "file": "Rajasthan",
+    "season": "September to November",
+    "seasonPlace": "Amber Fort",
+    "matches": [
+      "Hawa Mahal, Jaipur",
+      "Hawa Mahal"
+    ]
+  },
+  "Sikkim": {
+    "image": "assets/location/region-sikkim.webp",
+    "card": "assets/location/region-sikkim-card.webp",
+    "scene": "Gurudongmar Lake",
+    "display": "Sikkim",
+    "tag": "Glaciers & Monks",
+    "kind": "Lake",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Sikkim",
+    "season": "April to June",
+    "seasonPlace": "Kangchenjunga",
+    "matches": [
+      "Gurudongmar Lake"
+    ]
+  },
+  "Tamil Nadu": {
+    "image": "assets/location/region-tamil-nadu.webp",
+    "card": "assets/location/region-tamil-nadu-card.webp",
+    "scene": "Shore Temple, Mamallapuram",
+    "display": "Tamil Nadu",
+    "tag": "Dravidian Temples",
+    "kind": "Heritage",
+    "region": "South India",
+    "count": 250,
+    "file": "Tamil_Nadu",
+    "season": "December to March",
+    "seasonPlace": "Meenakshi Amman Temple",
+    "matches": [
+      "Shore Temple, Mamallapuram"
+    ]
+  },
+  "Telangana": {
+    "image": "assets/location/region-telangana.webp",
+    "card": "assets/location/region-telangana-card.webp",
+    "scene": "Charminar, Hyderabad",
+    "display": "Telangana",
+    "tag": "Kohinoor Land",
+    "kind": "Heritage",
+    "region": "South India",
+    "count": 250,
+    "file": "Telangana",
+    "season": "December to March",
+    "seasonPlace": "Charminar",
+    "matches": [
+      "Charminar, Hyderabad",
+      "Charminar"
+    ]
+  },
+  "Tripura": {
+    "image": "assets/location/region-tripura.webp",
+    "card": "assets/location/region-tripura-card.webp",
+    "scene": "Neermahal",
+    "display": "Tripura",
+    "tag": "Bamboo & Palaces",
+    "kind": "Heritage",
+    "region": "Northeast India",
+    "count": 250,
+    "file": "Tripura",
+    "season": "October to March",
+    "seasonPlace": "Ujjayanta Palace",
+    "matches": [
+      "Neermahal"
+    ]
+  },
+  "Uttar Pradesh": {
+    "image": "assets/location/region-uttar-pradesh.webp",
+    "card": "assets/location/region-uttar-pradesh-card.webp",
+    "scene": "Taj Mahal, Agra",
+    "display": "Uttar Pradesh",
+    "tag": "Mughal Splendour",
+    "kind": "Mountains",
+    "region": "North India",
+    "count": 250,
+    "file": "Uttar_Pradesh",
+    "season": "October to February",
+    "seasonPlace": "Taj Mahal",
+    "matches": [
+      "Taj Mahal, Agra",
+      "Taj Mahal"
+    ]
+  },
+  "Uttarakhand": {
+    "image": "assets/location/region-uttarakhand.webp",
+    "card": "assets/location/region-uttarakhand-card.webp",
+    "scene": "Valley of Flowers",
+    "display": "Uttarakhand",
+    "tag": "Dev Bhoomi",
+    "kind": "Mountains",
+    "region": "North India",
+    "count": 250,
+    "file": "Uttarakhand",
+    "season": "November to February",
+    "seasonPlace": "Rishikesh",
+    "matches": [
+      "Valley of Flowers"
+    ]
+  },
+  "West Bengal": {
+    "image": "assets/location/region-west-bengal.webp",
+    "card": "assets/location/region-west-bengal-card.webp",
+    "scene": "Darjeeling tea country",
+    "display": "West Bengal",
+    "tag": "Culture & Sweets",
+    "kind": "Nature",
+    "region": "East India",
+    "count": 250,
+    "file": "West_Bengal",
+    "season": "Year-round",
+    "seasonPlace": "Darjeeling",
+    "matches": [
+      "Darjeeling tea country"
+    ]
+  },
+  "Delhi": {
+    "image": "assets/location/region-delhi.webp",
+    "card": "assets/location/region-delhi-card.webp",
+    "scene": "Humayun’s Tomb",
+    "display": "Delhi",
+    "tag": "Capital Stories",
+    "kind": "Heritage",
+    "region": "North India",
+    "count": 250,
+    "file": "Delhi",
+    "season": "December to March",
+    "seasonPlace": "Red Fort",
+    "matches": [
+      "Humayun’s Tomb",
+      "Humayun's Tomb"
+    ]
+  },
+  "Jammu & Kashmir": {
+    "image": "assets/location/region-jammu-and-kashmir.webp",
+    "card": "assets/location/region-jammu-and-kashmir-card.webp",
+    "scene": "Dal Lake, Srinagar",
+    "display": "Jammu and Kashmir",
+    "tag": "Heaven on Earth",
+    "kind": "Lake",
+    "region": "North India",
+    "count": 250,
+    "file": "Jammu_Kashmir",
+    "season": "July to September",
+    "seasonPlace": "Dal Lake",
+    "matches": [
+      "Dal Lake, Srinagar"
+    ]
+  },
+  "Ladakh": {
+    "image": "assets/location/region-ladakh.webp",
+    "card": "assets/location/region-ladakh-card.webp",
+    "scene": "Pangong Tso",
+    "display": "Ladakh",
+    "tag": "High Altitude Desert",
+    "kind": "Mountains",
+    "region": "North India",
+    "count": 250,
+    "file": "Ladakh",
+    "season": "September to November",
+    "seasonPlace": "Pangong Tso Lake",
+    "matches": [
+      "Pangong Tso",
+      "Pangong Lake"
+    ]
+  },
+  "Puducherry": {
+    "image": "assets/location/region-puducherry.webp",
+    "card": "assets/location/region-puducherry-card.webp",
+    "scene": "Promenade Beach",
+    "display": "Puducherry",
+    "tag": "French Quarter",
+    "kind": "Lake",
+    "region": "South India",
+    "count": 250,
+    "file": "Puducherry",
+    "season": "September to November",
+    "seasonPlace": "Promenade Beach",
+    "matches": [
+      "Promenade Beach"
+    ]
+  },
+  "Chandigarh": {
+    "image": "assets/location/region-chandigarh.webp",
+    "card": "assets/location/region-chandigarh-card.webp",
+    "scene": "Sukhna Lake",
+    "display": "Chandigarh",
+    "tag": "City Beautiful",
+    "kind": "Lake",
+    "region": "North India",
+    "count": 250,
+    "file": "Chandigarh",
+    "season": "December to March",
+    "seasonPlace": "Rock Garden",
+    "matches": [
+      "Sukhna Lake"
+    ]
+  },
+  "Andaman & Nicobar": {
+    "image": "assets/location/region-andaman-and-nicobar-islands.webp",
+    "card": "assets/location/region-andaman-and-nicobar-islands-card.webp",
+    "scene": "Radhanagar Beach",
+    "display": "Andaman and Nicobar Islands",
+    "tag": "Island Paradise",
+    "kind": "Lake",
+    "region": "Bay of Bengal",
+    "count": 250,
+    "file": "Andaman_Nicobar_Islands",
+    "season": "September to November",
+    "seasonPlace": "Radhanagar Beach",
+    "matches": [
+      "Radhanagar Beach"
+    ]
+  },
+  "Lakshadweep": {
+    "image": "assets/location/region-lakshadweep.webp",
+    "card": "assets/location/region-lakshadweep-card.webp",
+    "scene": "Agatti Island",
+    "display": "Lakshadweep",
+    "tag": "Coral Atolls",
+    "kind": "Lake",
+    "region": "Arabian Sea",
+    "count": 250,
+    "file": "Lakshadweep",
+    "season": "October to March",
+    "seasonPlace": "Agatti Island",
+    "matches": [
+      "Agatti Island"
+    ]
+  },
+  "Dadra & Nagar Haveli": {
+    "image": "assets/location/region-dadra-and-nagar-haveli-and-daman-and-diu.webp",
+    "card": "assets/location/region-dadra-and-nagar-haveli-and-daman-and-diu-card.webp",
+    "scene": "Vanganga Lake",
+    "display": "Dadra and Nagar Haveli and Daman and Diu",
+    "tag": "Tribal Heartland",
+    "kind": "Lake",
+    "region": "West India",
+    "count": 250,
+    "file": "Dadra_Nagar_Haveli_Daman_Diu",
+    "season": "March to June",
+    "seasonPlace": "Daman Beach",
+    "matches": [
+      "Vanganga Lake"
+    ]
+  }
+};
+const FILM = {
+  duration: 10000,
+  video: {"src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Boat_floating_in_Alappuzha_canal%2C_Alappuzha%2C_Kerala.webm", "type": "video/webm; codecs=\"vp8, vorbis\""},
+  chapters: [
+    {state:'Kerala', name:'Kerala'}, {state:'Ladakh', name:'Ladakh'},
+    {state:'Rajasthan', name:'Rajasthan'}, {state:'Goa', name:'Goa'},
+    {state:'Himachal Pradesh', name:'Spiti'}
+  ]
+};
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const smallFilm = matchMedia('(max-width: 760px)');
+const saveData = Boolean(navigator.connection?.saveData);
+const byId = id => document.getElementById(id);
+function esc(value) {
+  return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[ch]));
+}
+function mediaUrl(value, link = false) {
+  if (!value || typeof value !== 'string' || /not available|upload required/i.test(value)) return '';
+  try {
+    const parsed = new URL(value, document.baseURI);
+    // Permit bundled photos when this guide is opened directly from an extracted ZIP.
+    if (!link && location.protocol === 'file:' && parsed.protocol === 'file:' &&
+        parsed.href.startsWith(new URL('assets/', document.baseURI).href)) return parsed.href;
+    if (parsed.protocol === 'https:' || (parsed.origin === location.origin && parsed.protocol === 'http:')) return parsed.href;
+  } catch {}
+  return '';
+}
+function icon(name) {return '<svg class="icon" aria-hidden="true"><use href="#ic-'+name+'"/></svg>'}
+function artType(category) {
+  const c = String(category).toLowerCase();
+  if (/water|coast|beach|sea|island|river|canal|lagoon|lake|dam|port/.test(c)) return ['water','#397579'];
+  if (/temple|fort|church|palace|monast|memorial|heritage|architecture|history|museum|cultur|tomb/.test(c)) return ['heritage','#886849'];
+  if (/food|market|cuisine/.test(c)) return ['food','#9a6242'];
+  if (/hill|valley|mount|peak|snow|cave|trek|adventure|rock/.test(c)) return ['ridge','#5e657e'];
+  if (/nature|wild|park|forest|garden|plantation|sanctuary/.test(c)) return ['leaf','#527554'];
+  return ['compass','#526b66'];
+}
+// Images reveal after decoding. Errors leave the category illustration visible.
+// The tiny local WebPs are color studies, so the grid never fetches a second remote thumbnail.
+function picture(src,category,variant='',alt='') {
+  const [kind,tint] = artType(category);
+  const url = mediaUrl(src);
+  return '<span class="media-fallback" style="--tint:'+tint+'"><span class="blur-wash" style="background-image:url(assets/img/blur-'+kind+'.webp)"></span>'+icon(kind)+'</span>'+
+    (url?'<img class="media-photo" src="'+esc(url)+'" loading="'+(variant==='eager'?'eager':'lazy')+'" decoding="async" alt="'+esc(alt)+'">':'');
+}
+function settlePhoto(img) {
+  if (!img.classList.contains('media-photo')) return;
+  if (img.naturalWidth) img.classList.add('ready');
+  else img.hidden=true;
+}
+document.addEventListener('load',e=>{if(e.target instanceof HTMLImageElement)settlePhoto(e.target)},true);
+document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement && e.target.classList.contains('media-photo'))e.target.hidden=true},true);
+function stateTile(name, featured) {
+  const meta=ATLAS[name];
+  const title=featured && name==='Himachal Pradesh'?'Spiti Valley':meta.display;
+  return '<button type="button" class="tile '+(featured?'feature-tile':'state-tile')+'" data-state="'+esc(name)+'">'+
+    '<span class="tile-media">'+picture(meta.card,meta.kind)+'</span>'+
+    (featured?'<span class="tile-kicker">'+esc(meta.region)+'</span>':'')+
+    '<span class="tile-title">'+esc(title)+'</span><span class="tile-meta">'+esc(featured?meta.scene:meta.tag)+'</span>'+
+    (featured?'':'<span class="tile-count" data-count-for="'+esc(name)+'">'+meta.count+' spots</span>')+'</button>';
+}
+function initFilm(){
+  byId('sceneLink').dataset.state='Kerala';
+  const player=byId('heroFilm'), stills=[byId('stillA'),byId('stillB')], hero=byId('hero');
+  let position=0, front=0, token=0, timer, visible=true, paused=reduced.matches||saveData;
+  const controls=byId('chapters'), play=byId('filmPause');
+  controls.innerHTML=FILM.chapters.map((c,i)=>'<button type="button" class="chapter" aria-label="Show '+esc(c.name)+'" data-chapter="'+i+'"></button>').join('');
+  function refreshControls(){
+    controls.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===position)));
+    play.setAttribute('aria-label',paused?'Play scenes':'Pause scenes');
+    play.innerHTML=icon(paused?'play':'pause');
+    hero.style.setProperty('--chapter',FILM.duration+'ms');
+    stills.forEach(img=>img.style.animationPlayState=paused||!visible?'paused':'running');
+  }
+  function schedule(){
+    clearTimeout(timer);
+    if(!paused&&visible&&!document.hidden) timer=setTimeout(()=>scene((position+1)%FILM.chapters.length),FILM.duration);
+  }
+  function label(text,name,state){
+    if(byId('sceneName').textContent!==name){
+      const link=byId('sceneLink');link.classList.remove('changed');void link.offsetWidth;link.classList.add('changed');
+    }
+    byId('sceneLabel').textContent=text;byId('sceneName').textContent=name;byId('sceneLink').dataset.state=state;
+  }
+  function tryFilm(){
+    if(position!==0||paused||!visible||document.hidden||saveData||reduced.matches||smallFilm.matches||!player.canPlayType(FILM.video.type))return;
+    if(!player.hasAttribute('src'))player.src=FILM.video.src;
+    player.play().catch(()=>player.classList.remove('on'));
+  }
+  function scene(index){
+    position=index; const attempt=++token;const chapter=FILM.chapters[index],meta=ATLAS[chapter.state];
+    player.pause();player.classList.remove('on');
+    const next=stills[1-front];next.classList.remove('on');
+    next.onload=()=>{
+      if(attempt!==token)return;
+      stills[front].classList.remove('on');front=1-front;next.classList.add('on');
+      if(!player.classList.contains('on'))label(meta.scene,chapter.name,chapter.state);
+    };
+    next.onerror=()=>{
+      if(attempt!==token || player.classList.contains('on'))return;
+      stills.forEach(i=>i.classList.remove('on'));label('Cover illustration','Kerala','Kerala');
+    };
+    next.src=meta.image;
+    refreshControls();tryFilm();schedule();
+  }
+  player.addEventListener('playing',()=>{
+    if(position!==0||paused||!visible||document.hidden){player.pause();return}
+    player.classList.add('on');label('Alappuzha canal','Kerala','Kerala');
+  });
+  player.addEventListener('error',()=>{
+    player.classList.remove('on');
+    if(position===0 && stills[front].classList.contains('on')) label(ATLAS.Kerala.scene,'Kerala','Kerala');
+  });
+  controls.addEventListener('click',e=>{const b=e.target.closest('[data-chapter]');if(b)scene(Number(b.dataset.chapter))});
+  play.addEventListener('click',()=>{paused=!paused;refreshControls();if(paused)player.pause();else tryFilm();schedule()});
+  function visibility(){
+    document.body.classList.toggle('at-cover',visible);
+    if(!visible||document.hidden)player.pause();else tryFilm();
+    refreshControls();schedule();
+  }
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;visibility()},{threshold:.12}).observe(hero);
+  document.addEventListener('visibilitychange',visibility);
+  reduced.addEventListener('change',()=>{paused=reduced.matches;player.pause();player.classList.remove('on');refreshControls();schedule()});
+  smallFilm.addEventListener('change',()=>{if(smallFilm.matches){player.pause();player.classList.remove('on');if(position===0&&stills[front].naturalWidth)label(ATLAS.Kerala.scene,'Kerala','Kerala')}else tryFilm()});
+  // Paint the bundled cover first. No video request occurs on narrow or data-saving devices.
+  if('requestIdleCallback' in window) requestIdleCallback(()=>scene(0),{timeout:1200});else setTimeout(()=>scene(0),100);
+  refreshControls();
+}
+function initCinema(){
+  const reel=byId('featureReel');
+  reel.innerHTML=FILM.chapters.map(c=>stateTile(c.state,true)).join('');
+  function syncReel(){byId('prevFeature').disabled=reel.scrollLeft<3;byId('nextFeature').disabled=reel.scrollLeft+reel.clientWidth>=reel.scrollWidth-3}
+  function advance(dir){const first=reel.firstElementChild;reel.scrollBy({left:dir*(first.offsetWidth+parseFloat(getComputedStyle(reel).gap)),behavior:reduced.matches?'instant':'smooth'})}
+  byId('prevFeature').onclick=()=>advance(-1);byId('nextFeature').onclick=()=>advance(1);reel.addEventListener('scroll',syncReel,{passive:true});new ResizeObserver(syncReel).observe(reel);
+  document.addEventListener('click',e=>{const card=e.target.closest('[data-state]');if(card){lastStateTrigger=card;openStatePanel(card.dataset.state)}});
+  const theme=byId('themeToggle');
+  function syncTheme(){const light=document.documentElement.dataset.theme==='light';theme.innerHTML=icon(light?'moon':'sun');theme.setAttribute('aria-label',light?'Switch to dark theme':'Switch to parchment theme')}
+  theme.onclick=()=>{const val=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=val;try{localStorage.setItem('otp-film-theme',val)}catch{}syncTheme()};
+  syncTheme();initFilm();
+  const allowPointer=matchMedia('(hover:hover) and (pointer:fine)');
+  let hover=null,frame=0,px=0,py=0;
+  document.addEventListener('pointermove',e=>{
+    if(!allowPointer.matches||reduced.matches)return;
+    const el=e.target.closest('.tile,.magnetic');
+    if(hover!==el&&hover)hover.style.removeProperty('transform');
+    hover=el;if(!el)return;px=e.clientX;py=e.clientY;
+    if(!frame)frame=requestAnimationFrame(()=>{frame=0;if(!hover)return;const b=hover.getBoundingClientRect();const x=(px-b.left)/b.width-.5,y=(py-b.top)/b.height-.5;
+      hover.style.transform=hover.classList.contains('tile')?'perspective(720px) rotateX('+(-y*4)+'deg) rotateY('+(x*4)+'deg)':'translate('+x*5+'px,'+y*5+'px)';});
+  },{passive:true});
+  document.addEventListener('pointerout',e=>{if(hover&&!hover.contains(e.relatedTarget)){hover.style.removeProperty('transform');hover=null}});
+}
+
+
+const STATES=[
+  {n:'Andhra Pradesh',e:'🌶️',t:'Temples & Spice'},{n:'Arunachal Pradesh',e:'🏔️',t:'Frontier Peaks'},
+  {n:'Assam',e:'🍵',t:'Tea Gardens'},{n:'Bihar',e:'🏛️',t:'Ancient Heritage'},
+  {n:'Chhattisgarh',e:'🌿',t:'Tribal Culture'},{n:'Goa',e:'🏖️',t:'Beaches & Fiestas'},
+  {n:'Gujarat',e:'🦁',t:'Lions & Salt Flats'},{n:'Haryana',e:'🌾',t:'Golden Harvests'},
+  {n:'Himachal Pradesh',e:'❄️',t:'Snow Peaks'},{n:'Jharkhand',e:'🌊',t:'Waterfalls & Forests'},
+  {n:'Karnataka',e:'🏯',t:'Palaces & Coffee'},{n:'Kerala',e:'🌴',t:'Backwaters & Spice'},
+  {n:'Madhya Pradesh',e:'🐯',t:'Tigers & Temples'},{n:'Maharashtra',e:'🏙️',t:'Forts & Beaches'},
+  {n:'Manipur',e:'🎭',t:'Arts & Lakes'},{n:'Meghalaya',e:'☁️',t:'Living Root Bridges'},
+  {n:'Mizoram',e:'🦋',t:'Blue Mountains'},{n:'Nagaland',e:'🪘',t:'Tribal Festivals'},
+  {n:'Odisha',e:'🛕',t:'Temples & Tribes'},{n:'Punjab',e:'🌾',t:'Land of Five Rivers'},
+  {n:'Rajasthan',e:'🏜️',t:'Deserts & Forts'},{n:'Sikkim',e:'🏔️',t:'Glaciers & Monks'},
+  {n:'Tamil Nadu',e:'🛕',t:'Dravidian Temples'},{n:'Telangana',e:'💎',t:'Kohinoor Land'},
+  {n:'Tripura',e:'🌺',t:'Bamboo & Palaces'},{n:'Uttar Pradesh',e:'🕌',t:'Mughal Splendour'},
+  {n:'Uttarakhand',e:'🙏',t:'Dev Bhoomi'},{n:'West Bengal',e:'🎨',t:'Culture & Sweets'},
+  {n:'Delhi',e:'🏛️',t:'Capital Stories'},{n:'Jammu & Kashmir',e:'🏔️',t:'Heaven on Earth'},
+  {n:'Ladakh',e:'🐪',t:'High Altitude Desert'},{n:'Puducherry',e:'🇫🇷',t:'French Quarter'},
+  {n:'Chandigarh',e:'🌹',t:'City Beautiful'},{n:'Andaman & Nicobar',e:'🐠',t:'Island Paradise'},
+  {n:'Lakshadweep',e:'🐬',t:'Coral Atolls'},{n:'Dadra & Nagar Haveli',e:'🌿',t:'Tribal Heartland'},
+];
+
+// In-memory caches filled by Firestore real-time listeners
+let gems=[], partners=[], trips=[], stories=[], spots=[];
+
+// Pending photo files
+let pendingPhotos = {};
+
+// ═══════ FIRESTORE HELPERS ═══════
+function refreshDashboard(){
+  if(!currentStateName) return;
+  updateCounters();
+  renderTrending();
+  renderModule(currentModule);
+}
+
+function showView(id){['loginView','signupView','forgotView'].forEach(vid=>document.getElementById(vid).style.display='none');document.getElementById(id).style.display='block'}
+
+async function doLogin(){
+  const email=v('li-email'),pass=v('li-pass');
+  if(!email||!pass){toast('⚠️ Please fill in all fields');return}
+  const btn=document.querySelector('#loginView .submit-btn');
+  btn.disabled=true;btn.textContent='⏳ Logging in...';
+  try {
+    await (await connectCloud()).signInWithEmailAndPassword(auth, email, pass);
+    closeModal('login');reset(['li-email','li-pass']);
+    toast(`🎉 Welcome back!`);
+  } catch(err){
+    toast('❌ '+(err.code==='auth/invalid-credential'?'Invalid email or password':err.message));
+  } finally { btn.disabled=false;btn.textContent='Login'; }
+}
+
+async function doSignup(){
+  const fname=v('su-fname'),lname=v('su-lname'),email=v('su-email'),pass=v('su-pass'),pass2=v('su-pass2');
+  if(!fname||!lname||!email||!pass||!pass2){toast('⚠️ Please fill in all fields');return}
+  if(pass.length<6){toast('⚠️ Password must be at least 6 characters');return}
+  if(pass!==pass2){toast('❌ Passwords do not match');return}
+  const btn=document.querySelector('#signupView .submit-btn');
+  btn.disabled=true;btn.textContent='⏳ Creating account...';
+  try {
+    const cred = await (await connectCloud()).createUserWithEmailAndPassword(auth, email, pass);
+    await cloudApi.updateProfile(cred.user, { displayName: fname+' '+lname });
+    closeModal('login');reset(['su-fname','su-lname','su-email','su-pass','su-pass2']);
+    toast(`🎉 Account created! Welcome, ${fname}!`);
+  } catch(err){
+    toast('❌ '+(err.code==='auth/email-already-in-use'?'Email already registered':err.message));
+  } finally { btn.disabled=false;btn.textContent='Create Account'; }
+}
+
+async function doForgot(){
+  const email=v('fp-email');
+  if(!email){toast('⚠️ Enter your email');return}
+  const btn=document.querySelector('#forgotView .submit-btn');
+  btn.disabled=true;btn.textContent='⏳ Sending...';
+  try {
+    await (await connectCloud()).sendPasswordResetEmail(auth, email);
+    toast('📧 Password reset email sent! Check your inbox.');
+    reset(['fp-email']);showView('loginView');
+  } catch(err){
+    toast('❌ '+(err.code==='auth/user-not-found'?'No account found with this email':err.message));
+  } finally { btn.disabled=false;btn.textContent='Send Reset Link'; }
+}
+
+async function logout(){
+  await (await connectCloud()).signOut(auth);
+  toast('👋 Logged out successfully');
+}
+
+function updateNavUser(){
+  const nu=document.getElementById('navUser'),lb=document.getElementById('navLoginBtn');
+  if(currentUser){
+    nu.classList.add('show');lb.style.display='none';
+    const name = currentUser.displayName||currentUser.email||'User';
+    document.getElementById('navAvatar').textContent=name[0].toUpperCase();
+    document.getElementById('navUserName').textContent=name.split(' ')[0];
+  } else {
+    nu.classList.remove('show');lb.style.display='block';
+  }
+}
+
+// ═══════ PHOTO PREVIEW (local preview only) ═══════
+function previewPhoto(input, previewId) {
+  const file = input.files[0];
+  if (!file) return;
+  // Store file reference for upload on submit
+  pendingPhotos[previewId] = file;
+  // Show local preview immediately
+  const reader = new FileReader();
+  reader.onload = e => {
+    const img = document.getElementById(previewId);
+    img.src = e.target.result;
+    img.style.display = 'block';
+  };
+  reader.readAsDataURL(file);
+}
+
+// ═══════ STATES ═══════
+// The first view needs zero catalogue bytes. Cache state files on demand; use the
+// combined export only if an individual file is missing (older deployments).
+const catalog = new Map();
+const requests = new Map();
+let combinedRequest=null, globalState='', catalogEpoch=0, globalLimit=24, moduleLimit=24;
+let panelError=false, lastStateTrigger=null;
+async function fromCombined(key) {
+  if(!combinedRequest)combinedRequest=fetch('./_ALL_INDIA_TOURIST_SPOTS.json')
+    .then(r=>{if(!r.ok)throw Error('Catalogue unavailable');return r.json()})
+    .catch(err=>{combinedRequest=null;throw err});
+  const raw=await combinedRequest;
+  const rows=raw?.data?.[key];
+  if(!Array.isArray(rows))throw Error('State file unavailable');
+  return rows;
+}
+// File previews cannot fetch sibling JSON in standard desktop browsers. Load the
+// static preview snapshot only on file://. GitHub Pages continues to read the JSON files.
+let localGuideRequest;
+function localGuides(){
+  if(!localGuideRequest){
+    localGuideRequest=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src='./assets/local-guides.js';
+      script.onload=()=>{const guides=window.OTP_LOCAL_GUIDES;delete window.OTP_LOCAL_GUIDES;script.remove();
+        if(guides)resolve(guides);else reject(Error('Local catalogue unavailable'))};
+      script.onerror=()=>{script.remove();reject(Error('Extract the complete ZIP before opening index.html'))};
+      document.head.append(script);
+    }).catch(error=>{localGuideRequest=null;throw error});
+  }
+  return localGuideRequest;
+}
+async function loadState(name){
+  if(catalog.has(name))return catalog.get(name);
+  if(requests.has(name))return requests.get(name);
+  const key=ATLAS[name].file;
+  const pending=(async()=>{
+    if(location.protocol==='file:'){
+      const rows=(await localGuides())[key];
+      if(!Array.isArray(rows))throw Error('Missing local state guide');
+      catalog.set(name,rows);return rows;
+    }
+    let rows;
+    try{
+      const r=await fetch('./'+key+'.json');if(!r.ok)throw Error('Missing state file');
+      const data=await r.json();if(!Array.isArray(data.spots))throw Error('Invalid state file');rows=data.spots;
+    }catch{rows=await fromCombined(key)}
+    catalog.set(name,rows);return rows;
+  })().finally(()=>requests.delete(name));
+  requests.set(name,pending);return pending;
+}
+function renderStates(){byId('statesGrid').innerHTML=STATES.map(s=>stateTile(s.n,false)).join('')}
+function spotKey(name,p){return 'guide_'+ATLAS[name].file+'_'+String(p.id).replace(/[^a-z0-9_-]/gi,'_')}
+// Each entry is addressed by state file and catalogue ID because names and IDs repeat across India.
+const locationPhotoPools = new Map();
+function spotPhotograph(spot, state, large) {
+  const supplied = mediaUrl(spot.photo);
+  const title = spot.spot_name || spot.name || 'Travel spot';
+  if (supplied) return {url: supplied, scene: title, regional: false};
+
+  const collection = window.OTP_LOCATION_PHOTOS?.[ATLAS[state].file];
+  if (!collection) return {url: '', scene: '', regional: false};
+  const exact = spot.spot_name && collection.places[spot.id];
+  let photo = exact;
+  if (!photo) {
+    // Use similar scenery only when the catalogue has a photograph in the same state and category.
+    // The caption always identifies the place actually depicted.
+    if (!locationPhotoPools.has(collection)) {
+      const groups = new Map();
+      for (const item of Object.values(collection.places)) {
+        const category = item.category.toLowerCase();
+        if (!groups.has(category)) groups.set(category, []);
+        const group = groups.get(category);
+        if (!group.some(existing => existing.image === item.image)) group.push(item);
+      }
+      locationPhotoPools.set(collection, groups);
+    }
+    const category = String(spot.category || spot.cat || '').toLowerCase();
+    const group = locationPhotoPools.get(collection).get(category);
+    if (group?.length) {
+      let hash = 0;
+      for (const character of String(spot.id || title)) hash = (Math.imul(hash, 31) + character.charCodeAt(0)) >>> 0;
+      photo = group[hash % group.length];
+    } else {
+      photo = collection.region;
+    }
+  }
+  return {url: large ? photo.image : photo.card, scene: photo.scene, regional: !exact, credit: photo};
+}
+function renderSpotPhotoCredit(box, photography) {
+  box.replaceChildren();
+  const photo = photography.credit;
+  box.hidden = !photo;
+  if (!photo) return;
+  const source = document.createElement('a');
+  source.textContent = photo.credit;
+  source.href = photo.source;
+  const license = document.createElement('a');
+  license.textContent = photo.license;
+  license.href = photo.licenseUrl;
+  for (const link of [source, license]) { link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+  box.append((photography.regional ? 'Regional photo · ' : 'Photo · ') + photo.scene + ' — ', source, ' · ', license);
+}
+
+
+function spotFields(p,name,large=false){
+  const meta=ATLAS[name];
+  const title=p.spot_name||p.name||'Tourist spot', cat=p.category||p.cat||'Place';
+  const photography=spotPhotograph(p,name,large);
+  const loc=p.location_area||p.loc||'';
+  const place=[meta.display,loc].filter((val,i,all)=>val&&all.indexOf(val)===i).join(' · ');
+  return {title,cat,photography,place,desc:p.description||p.desc||'',travel:p.travel_information||p.travel||'',
+    map:mediaUrl(p.google_maps_link||p.maplink,true)};
+}
+function spotAttributes(name,id,community){
+  return 'data-spot-state="'+esc(name)+'" data-spot-id="'+esc(id)+'" data-spot-source="'+(community?'community':'guide')+'"';
+}
+function showSpot(entry){
+  const {spotState:state,spotId:id,spotSource:source}=entry.dataset;
+  const records=source==='guide'?catalog.get(state):spots;
+  const spot=records?.find(x=>String(x.id)===id&&(source==='guide'||x.state===state));
+  if(!spot||!ATLAS[state]){toast('This spot is no longer available.');return}
+  const details=spotFields(spot,state,true);
+  byId('spotDetailTitle').textContent=details.title;
+  byId('spotDetailCategory').textContent=details.cat;
+  byId('spotDetailPhoto').innerHTML=picture(details.photography.url,details.cat,'eager',details.photography.scene);
+  renderSpotPhotoCredit(byId('spotDetailPhotoCredit'),details.photography);
+  byId('spotDetailPlace').textContent=details.place;
+  byId('spotDetailDescription').textContent=details.desc;
+  byId('spotDetailTravel').textContent=details.travel;
+  byId('spotDetailTravelBlock').hidden=!details.travel;
+  const credit=byId('spotDetailCredit');credit.hidden=!spot.who;credit.textContent=spot.who?'Shared by '+spot.who:'';
+  const link=byId('spotDetailMap');link.href=details.map||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(details.title+', '+ATLAS[state].display+', India');
+  link.textContent=details.map?'View on map':'Search Google Maps';
+  const trigger=entry.querySelector('.spot-title-button')||entry;
+  trigger.focus({preventScroll:true});
+  openModal('spotDetail');byId('spotDetailModal').querySelector('.modal').scrollTop=0;
+}
+function spotCardHtml(p,name,interactive=false){
+  const {title,cat,photography,place,desc,travel,map}=spotFields(p,name);
+  const id=p.spot_name?spotKey(name,p):p.id;
+  let actions='';
+  if(interactive){
+    actions='<div class="mod-card-actions"><button class="mod-action-btn '+(isLiked(id)?'liked':'')+'" id="lbtn_'+id+'" onclick="toggleLike(\''+id+'\',this.id)" aria-label="Like this spot">♥ '+getLikes(id)+'</button>'+
+      '<button class="mod-action-btn '+(getSaves(id)?'saved':'')+'" id="sbtn_'+id+'" onclick="toggleSave(\''+id+'\',this.id)">'+(getSaves(id)?'✓ Saved':'Save')+'</button>'+
+      (currentUser&&p.uid===currentUser.uid?'<button class="del-btn" data-type="spot" data-id="'+esc(id)+'">Delete</button>':'')+'</div>'+commentsHtml(id);
+  }
+  return '<article class="gem-card spot-entry" '+spotAttributes(name,p.id,!p.spot_name)+'><div class="spot-art"><div class="tile-media">'+picture(photography.url,cat,'',photography.scene)+'</div><span class="poster-shade"></span><span class="tile-kicker">'+esc(cat)+'</span><h3><button type="button" class="spot-title-button" aria-haspopup="dialog" aria-controls="spotDetailModal">'+esc(title)+'</button></h3><span class="spot-open-hint" aria-hidden="true">View details</span></div><div class="gem-body">'+(photography.regional?'<p class="regional-caption">Regional photo · '+esc(photography.scene)+'</p>':'')+'<p class="gem-state">'+esc(place)+'</p><p class="gem-desc">'+esc(desc)+'</p>'+
+    (travel?'<details class="spot-more"><summary>Travel information</summary><p>'+esc(travel)+'</p></details>':'')+
+    (map?'<a class="trip-map-link" href="'+esc(map)+'" target="_blank" rel="noopener">View on map</a>':'')+
+    (p.who?'<p class="gem-contrib">Shared by '+esc(p.who)+'</p>':'')+actions+'</div></article>';
+}
+function renderModSpots(){
+  const state=currentStateName;if(!ATLAS[state])return;
+  const search=getSearch('searchSpots'),cat=getFilter('filterSpotsCat');
+  const incoming=spots.filter(x=>x.state===state),guide=catalog.get(state);
+  const grid=byId('modSpotsGrid');
+  let items=[...incoming,...(guide||[])].filter(x=>
+    (!cat||cat===(x.category||x.cat))&&(!search||[x.spot_name||x.name,x.description||x.desc,x.location_area||x.loc].join(' ').toLowerCase().includes(search)));
+  if(getFilter('sortSpots')==='liked')items.sort((a,b)=>getLikes(b.spot_name?spotKey(state,b):b.id)-getLikes(a.spot_name?spotKey(state,a):a.id));
+  grid.innerHTML=items.slice(0,moduleLimit).map(x=>spotCardHtml(x,state,true)).join('');
+  if(items.length>moduleLimit)grid.insertAdjacentHTML('beforeend','<div class="more-row"><button class="add-btn" id="moreStateSpots">Load more spots</button></div>');
+  if(!guide)grid.insertAdjacentHTML('beforeend',panelError?'<div class="mod-empty"><p>Couldn’t load the state guide.</p><button class="add-btn" id="retryState">Retry</button></div>':'<div class="skeleton" aria-label="Loading state guide"></div>');
+  else if(!items.length)grid.innerHTML='<div class="mod-empty"><p>No spots match these filters.</p><button class="add-btn" onclick="openModal(\'stateGem\')">Add a spot</button></div>';
+}
+function updateStateGuide(name){
+  panelError=false;
+  loadState(name).then(rows=>{
+    if(currentStateName!==name)return;
+    const select=byId('filterSpotsCat'),old=select.value;
+    const cats=[...new Set([...rows.map(x=>x.category),...spots.filter(x=>x.state===name).map(x=>x.cat)].filter(Boolean))].sort();
+    select.textContent='';select.append(new Option('All categories',''),...cats.map(c=>new Option(c,c)));select.value=cats.includes(old)?old:'';
+    updateCounters();if(currentModule==='spots')renderModSpots();
+  }).catch(()=>{if(currentStateName===name){panelError=true;if(currentModule==='spots')renderModSpots()}});
+}
+async function renderMoreSpots(){
+  const epoch=++catalogEpoch, selected=globalState, target=globalLimit;
+  const box=byId('places-container'),loading=byId('places-loading'),err=byId('places-error'),more=byId('places-loadmore');
+  err.style.display='none';loading.style.display='block';more.style.display='none';
+  if(!box.children.length)box.innerHTML='<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  try{
+    let html='',total=0;const states=selected?[selected]:STATES.map(s=>s.n).sort();
+    for(const name of states){
+      if(total>=target)break;
+      const rows=await loadState(name);if(epoch!==catalogEpoch)return;
+      html+=rows.slice(0,target-total).map(x=>spotCardHtml(x,name)).join('');total+=rows.length;
+    }
+    box.innerHTML=html||'<p class="empty-state">No spots found.</p>';loading.style.display='none';
+    const count=states.reduce((n,k)=>n+(catalog.get(k)?.length??ATLAS[k].count),0);
+    more.style.display=target<count?'block':'none';
+  }catch{if(epoch!==catalogEpoch)return;loading.style.display='none';box.querySelectorAll('.skeleton').forEach(el=>el.remove());err.style.display='block';err.innerHTML='The guide could not load. <button class="add-btn" id="retryCatalog">Retry</button>'}
+}
+function loadMoreSpots(){globalLimit+=24;renderMoreSpots()}
+function initCatalog(){
+  const select=byId('spotsStateFilter');
+  STATES.map(s=>s.n).sort().forEach(name=>select.add(new Option(ATLAS[name].display+' ('+ATLAS[name].count+')',name)));
+  select.addEventListener('change',()=>{globalState=select.value;globalLimit=24;byId('places-container').textContent='';renderMoreSpots()});
+  const observer=new IntersectionObserver(([e])=>{if(e.isIntersecting){observer.disconnect();renderMoreSpots()}},{rootMargin:'350px'});
+  observer.observe(byId('tourist-spots'));
+  document.addEventListener('click',e=>{
+    const entry=e.target.closest('[data-spot-id]');
+    if(entry){
+      const control=e.target.closest('a,button,input,select,textarea,details,label,[contenteditable="true"]');
+      if(entry===control||!control||control.classList.contains('spot-title-button'))showSpot(entry);
+      return;
+    }
+    if(e.target.id==='moreStateSpots'){moduleLimit+=24;renderModSpots()}
+    if(e.target.id==='retryState')updateStateGuide(currentStateName);
+    if(e.target.id==='retryCatalog')renderMoreSpots();
+  });
+}
+
+
+let currentStateName='';
+let currentModule='spots';
+
+// ── Open/close dashboard ──
+function openStatePanel(state){
+  if(!ATLAS[state])return;
+  const changed=currentStateName!==state;
+  currentStateName=state;moduleLimit=24;
+  if(changed)byId('stateDashboard').querySelectorAll('input,select').forEach(el=>{if(el.tagName==='SELECT')el.selectedIndex=0;else el.value=''});
+  const meta=ATLAS[state],dash=byId('stateDashboard');
+  byId('sdashTitle').textContent=meta.display;byId('trendingStateName').textContent=meta.display;
+  dash.querySelector('.sdash-subtitle').textContent=meta.tag;
+  byId('statePoster').innerHTML=picture(meta.image,meta.kind,'eager');
+  const preview=document.createElement('img');preview.src=meta.card;preview.alt='';preview.className='image-preview';
+  preview.onerror=()=>preview.remove();byId('statePoster').querySelector('.media-photo')?.before(preview);
+  byId('stateFacts').innerHTML='<span>'+esc(meta.region)+'</span><span title="From the supplied spot guide">Best season for '+esc(meta.seasonPlace)+' · '+esc(meta.season)+'</span><span id="bannerSpotCount"></span>';
+  dash.classList.add('open');byId('sgTitle').textContent='Add a tourist spot in '+meta.display;
+  openModule('spots');updateCounters();renderTrending();updateStateGuide(state);
+  byId('sdashTitle').focus({preventScroll:true});
+  dash.scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'});
+}
+function closeStatePanel(){
+  byId('stateDashboard').classList.remove('open');currentStateName='';
+  (lastStateTrigger?.isConnected?lastStateTrigger:byId('statesGrid').querySelector('button'))?.focus();
+}
+
+
+function updateCounters(){
+  const s=currentStateName;
+  const count=(catalog.get(s)?.length??ATLAS[s].count)+spots.filter(x=>x.state===s).length;
+  byId('cntSpots').textContent=count;byId('bannerSpotCount').textContent=count+' spots';
+  document.getElementById('cntGems').textContent=gems.filter(x=>x.state===s).length;
+  document.getElementById('cntPartners').textContent=partners.filter(x=>x.dest&&x.dest.toLowerCase().includes(s.toLowerCase())).length;
+  document.getElementById('cntTrips').textContent=trips.filter(x=>x.dest&&x.dest.toLowerCase().includes(s.toLowerCase())).length;
+  document.getElementById('cntStories').textContent=stories.filter(x=>x.place&&x.place.toLowerCase().includes(s.toLowerCase())).length;
+}
+
+// ── Switch module ──
+function openModule(mod){
+  currentModule=mod;
+  ['spots','gems','partners','trips','stories'].forEach(m=>{
+    document.getElementById('mod'+cap(m)).classList.toggle('active',m===mod);
+    document.getElementById('cat'+cap(m)).classList.toggle('active',m===mod);
+    document.getElementById('cat'+cap(m)).setAttribute('aria-pressed',String(m===mod));
+  });
+  renderModule(mod);
+}
+
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+
+// ── Search/filter any module ──
+function filterModule(mod){if(mod==='spots')moduleLimit=24;renderModule(mod)}
+
+function getSearch(id){ const el=document.getElementById(id); return el?el.value.trim().toLowerCase():''; }
+function getFilter(id){ const el=document.getElementById(id); return el?el.value:''; }
+
+function renderModule(mod){
+  if(mod==='spots') renderModSpots();
+  else if(mod==='gems') renderModGems();
+  else if(mod==='partners') renderModPartners();
+  else if(mod==='trips') renderModTrips();
+  else if(mod==='stories') renderModStories();
+}
+
+// ── Likes (localStorage) ──
+function getLikes(id){ try{return JSON.parse(localStorage.getItem('likes_'+id))||0}catch{return 0} }
+function isLiked(id){ try{return JSON.parse(localStorage.getItem('liked_'+id))||false}catch{return false} }
+function toggleLike(id,btnId){
+  const liked=isLiked(id);
+  const count=getLikes(id)+(liked?-1:1);
+  localStorage.setItem('likes_'+id,count);
+  localStorage.setItem('liked_'+id,!liked);
+  const btn=document.getElementById(btnId);
+  if(btn){btn.textContent=(liked?'🤍 ':'❤️ ')+count;btn.classList.toggle('liked',!liked);}
+}
+function getSaves(id){ try{return JSON.parse(localStorage.getItem('saved_'+id))||false}catch{return false} }
+function toggleSave(id,btnId){
+  const saved=getSaves(id);
+  localStorage.setItem('saved_'+id,!saved);
+  const btn=document.getElementById(btnId);
+  if(btn){btn.textContent=saved?'🔖 Save':'✅ Saved';btn.classList.toggle('saved',!saved);}
+}
+
+// ── Comments (localStorage) ──
+function getComments(id){ try{return JSON.parse(localStorage.getItem('comments_'+id))||[]}catch{return[]} }
+function addComment(id,inputId,listId){
+  const inp=document.getElementById(inputId);
+  if(!inp||!inp.value.trim()) return;
+  const name=currentUser?.displayName?.split(' ')[0]||'Guest';
+  const comments=getComments(id);
+  comments.push({name,text:inp.value.trim(),time:Date.now()});
+  localStorage.setItem('comments_'+id,JSON.stringify(comments));
+  inp.value='';
+  const list=document.getElementById(listId);
+  if(list) list.innerHTML=renderComments(id);
+}
+function renderComments(id){
+  return getComments(id).slice(-3).map(c=>`<div class="comment-item"><strong>${esc(c.name)}:</strong> ${esc(c.text)}</div>`).join('');
+}
+function commentsHtml(id){
+  const cid='cml_'+id;
+  const iid='cmi_'+id;
+  return `<div class="comments-section">
+    <div id="${cid}">${renderComments(id)}</div>
+    <div class="comment-input-row">
+      <input id="${iid}" placeholder="Add a comment…"/>
+      <button onclick="addComment('${id}','${iid}','${cid}')">Post</button>
+    </div>
+  </div>`;
+}
+
+// ── Stars ──
+function stars(n){ return '⭐'.repeat(Math.min(5,Math.max(0,Math.round(n||0))))||''; }
+
+// ─────────── SPOTS MODULE ───────────
+function renderModGems(){
+  const s=currentStateName;
+  const search=getSearch('searchGems');
+  const cat=getFilter('filterGemsCat');
+  let data=gems.filter(x=>x.state===s);
+  if(search) data=data.filter(x=>(x.name+' '+x.desc).toLowerCase().includes(search));
+  if(cat) data=data.filter(x=>x.cat===cat);
+  if(getFilter('sortGems')==='liked')data.sort((a,b)=>getLikes(b.id)-getLikes(a.id));
+  const g=document.getElementById('modGemsGrid');
+  if(!data.length){g.innerHTML=`<div class="mod-empty"><div class="me-icon">💎</div><p>No hidden gems for ${s} yet.</p><button class="mod-add-btn" onclick="openModal('gem')">+ Add First Gem</button></div>`;return;}
+  g.innerHTML=data.map(x=>{
+    const lc=getLikes(x.id);const il=isLiked(x.id);const sv=getSaves(x.id);
+    return`<div class="mod-card">
+      <div class="mod-card-img">${picture(x.photo,x.cat)}</div>
+      <div class="mod-card-body">
+        <span class="mod-card-cat">${x.cat||'Gem'}</span>
+        <div class="mod-card-name">${esc(x.name)}</div>
+        <div class="mod-card-desc">${esc(x.desc)}</div>
+        <div class="mod-card-actions">
+          <button class="mod-action-btn ${il?'liked':''}" id="lbtn_${x.id}" onclick="toggleLike('${x.id}','lbtn_${x.id}')">${il?'❤️':'🤍'} ${lc}</button>
+          <button class="mod-action-btn ${sv?'saved':''}" id="sbtn_${x.id}" onclick="toggleSave('${x.id}','sbtn_${x.id}')">${sv?'✅ Saved':'🔖 Save'}</button>
+          ${x.maplink?`<a class="mod-map-btn" href="${esc(mediaUrl(x.maplink,true))}" target="_blank" rel="noopener">🗺️ Maps</a>`:''}
+          ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="gem" data-id="${x.id}">🗑️</button>`:''}
+        </div>
+        <div style="font-size:.7rem;color:var(--text-light);margin-top:6px">👤 ${esc(x.who)}</div>
+        ${commentsHtml(x.id)}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ─────────── PARTNERS MODULE ───────────
+function renderModPartners(){
+  const s=currentStateName;
+  const search=getSearch('searchPartners');
+  const style=getFilter('filterPartnersStyle');
+  let data=partners.filter(x=>x.dest&&x.dest.toLowerCase().includes(s.toLowerCase()));
+  if(search) data=data.filter(x=>(x.name+' '+x.bio+' '+x.dest).toLowerCase().includes(search));
+  if(style) data=data.filter(x=>x.style===style);
+  if(getFilter('sortPartners')==='date')data.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
+  const g=document.getElementById('modPartnersGrid');
+  if(!data.length){g.innerHTML=`<div class="mod-empty"><div class="me-icon">🤝</div><p>No travel partners for ${s} yet.</p><button class="mod-add-btn" onclick="openModal('partner')">+ Add Profile</button></div>`;return;}
+  g.innerHTML=data.map(x=>`
+    <div class="partner-mod-card">
+      <div class="pmc-avatar">${esc(x.name[0])}</div>
+      <div class="pmc-name">${esc(x.name)}</div>
+      <div class="pmc-badges">
+        <span class="pmc-badge">${esc(x.style)} Traveler</span>
+        ${x.date?`<span class="pmc-badge">📅 ${fmtDate(x.date)}</span>`:''}
+        <span class="pmc-badge">📍 ${esc(x.dest)}</span>
+      </div>
+      <div class="pmc-bio">${esc(x.bio)}</div>
+      ${x.contact?`<div style="font-size:.75rem;color:var(--text-light);margin-bottom:10px">📬 ${esc(x.contact)}</div>`:''}
+      <div class="pmc-actions">
+        <button class="pmc-req-btn" data-partner-id="${esc(x.id)}">✈️ Send Request</button>
+        <button class="pmc-chat-btn" data-partner-id="${esc(x.id)}">💬 Chat</button>
+      </div>
+      ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="partner" data-id="${x.id}" style="margin-top:8px">🗑️ Delete</button>`:''}
+    </div>`).join('');
+}
+
+// ─────────── TRIPS MODULE ───────────
+function renderModTrips(){
+  const s=currentStateName;
+  const search=getSearch('searchTrips');
+  const status=getFilter('filterTripsStatus');
+  let data=trips.filter(x=>x.dest&&x.dest.toLowerCase().includes(s.toLowerCase()));
+  if(search) data=data.filter(x=>(x.name+' '+x.dest+' '+x.desc).toLowerCase().includes(search));
+  if(status) data=data.filter(x=>x.open===status);
+  if(getFilter('sortTrips')==='date')data.sort((a,b)=>(a.start||'9999').localeCompare(b.start||'9999'));
+  const g=document.getElementById('modTripsGrid');
+  if(!data.length){g.innerHTML=`<div class="mod-empty"><div class="me-icon">🗺️</div><p>No trip plans for ${s} yet.</p><button class="mod-add-btn" onclick="openModal('trip')">+ Create Trip</button></div>`;return;}
+  g.innerHTML=data.map(x=>{
+    const statusCls=x.open==='yes'?'open':'full';
+    const statusTxt=x.open==='yes'?'✅ Open':'🔒 Closed';
+    return`<div class="mod-card">
+      <div class="mod-card-body" style="padding:16px">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+          <span class="trip-status ${statusCls}">${statusTxt}</span>
+          <span style="font-size:.73rem;color:var(--text-light)">👥 ${esc(x.num)} travelers</span>
+        </div>
+        <div class="mod-card-name">${esc(x.name)}</div>
+        <div class="mod-card-meta">📍 ${esc(x.dest)}</div>
+        <div style="font-size:.74rem;color:var(--text-light);margin-bottom:8px">📅 ${fmtDate(x.start)} → ${fmtDate(x.end)}</div>
+        <div class="mod-card-desc">${esc(x.desc)}</div>
+        <div style="background:var(--green-pale);border-radius:8px;padding:8px 10px;margin-bottom:8px;font-size:.78rem;color:var(--green)">
+          🧑 ${esc(x.who)}${x.phone?' · 📞 '+x.phone:''}${x.email?' · ✉️ '+x.email:''}
+        </div>
+        <div class="mod-card-actions">
+          ${x.maplink?`<a class="mod-map-btn" href="${esc(mediaUrl(x.maplink,true))}" target="_blank" rel="noopener">🗺️ Location</a>`:''}
+          ${x.open==='yes'?`<button class="mod-action-btn" onclick="openContactTrip('${x.id}')">✉️ Join Trip</button>`:''}
+          ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="trip" data-id="${x.id}">🗑️</button>`:''}
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ─────────── STORIES MODULE ───────────
+function renderModStories(){
+  const s=currentStateName;
+  const search=getSearch('searchStories');
+  let data=stories.filter(x=>x.place&&x.place.toLowerCase().includes(s.toLowerCase()));
+  if(search) data=data.filter(x=>(x.name+' '+x.place+' '+x.story).toLowerCase().includes(search));
+  if(getFilter('sortStories')==='liked')data.sort((a,b)=>getLikes(b.id)-getLikes(a.id));
+  const g=document.getElementById('modStoriesGrid');
+  if(!data.length){g.innerHTML=`<div class="mod-empty"><div class="me-icon">📖</div><p>No stories about ${s} yet.</p><button class="mod-add-btn" onclick="openModal('story')">+ Share Story</button></div>`;return;}
+  g.innerHTML=data.map(x=>{
+    const lc=getLikes(x.id);const il=isLiked(x.id);const sv=getSaves(x.id);
+    return`<div class="mod-card">
+      ${x.photo?`<div class="mod-card-img">${picture(x.photo,"Nature")}</div>`:''}
+      <div class="mod-card-body">
+        <div class="mod-card-name">${esc(x.name)}</div>
+        <div class="mod-card-meta">📍 ${esc(x.place)}</div>
+        <div class="mod-card-desc" style="font-style:italic">"${esc(x.story)}"</div>
+        ${x.tip?`<div style="background:var(--gold-pale);border-left:3px solid var(--gold);padding:6px 10px;border-radius:0 7px 7px 0;font-size:.77rem;margin-bottom:8px">💡 ${esc(x.tip)}</div>`:''}
+        <div class="mod-card-actions">
+          <button class="mod-action-btn ${il?'liked':''}" id="lbtn_${x.id}" onclick="toggleLike('${x.id}','lbtn_${x.id}')">${il?'❤️':'🤍'} ${lc}</button>
+          <button class="mod-action-btn ${sv?'saved':''}" id="sbtn_${x.id}" onclick="toggleSave('${x.id}','sbtn_${x.id}')">${sv?'✅ Saved':'🔖 Save'}</button>
+          ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="story" data-id="${x.id}">🗑️</button>`:''}
+        </div>
+        ${commentsHtml(x.id)}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ─────────── TRENDING ───────────
+function renderTrending(){
+  const s=currentStateName;
+  const topSpots=spots.filter(x=>x.state===s).slice(0,3);
+  const topStories=stories.filter(x=>x.place&&x.place.toLowerCase().includes(s.toLowerCase())).slice(0,2);
+  const openTrips=trips.filter(x=>x.dest&&x.dest.toLowerCase().includes(s.toLowerCase())&&x.open==='yes').slice(0,2);
+  const activePartners=partners.filter(x=>x.dest&&x.dest.toLowerCase().includes(s.toLowerCase())).slice(0,2);
+  const all=[
+    ...topSpots.map(x=>({icon:'📍',text:x.name,sub:'Tourist Spot',mod:'spots',spotId:x.id})),
+    ...topStories.map(x=>({icon:'📖',text:x.name+' @ '+x.place,sub:'Travel Story',mod:'stories'})),
+    ...openTrips.map(x=>({icon:'🗺️',text:x.name,sub:'Open Trip Plan',mod:'trips'})),
+    ...activePartners.map(x=>({icon:'🤝',text:x.name,sub:x.style+' Traveler',mod:'partners'}))
+  ];
+  const bar=byId('trendingTags');bar.parentElement.hidden=!all.length;
+  // Both trending representations point at the precise community spot.
+  const target=t=>t.spotId?spotAttributes(s,t.spotId,true)+' aria-haspopup="dialog"':'onclick="openModule(\''+t.mod+'\')"';
+  bar.innerHTML=all.slice(0,4).map(t=>'<button type="button" class="sdash-trending-tag" '+target(t)+'>'+esc(t.text)+'</button>').join('');
+  const g=document.getElementById('trendingGrid');
+  if(!all.length){g.innerHTML='<p style="font-size:.85rem;color:var(--text-light)">Add content to see trending items here!</p>';return;}
+  g.innerHTML=all.map(t=>`<button type="button" class="trending-chip" ${target(t)}>
+    <span class="trending-chip-icon">${t.icon}</span>
+    <span><span class="trending-chip-text">${esc(t.text)}</span> <span class="trending-chip-sub">${esc(t.sub)}</span></span>
+  </button>`).join('');
+}
+
+// ═══════ GEMS (global section) ═══════
+function renderGems(){
+  const g=document.getElementById('gemsGrid');
+  if(!gems.length){g.innerHTML=`<div class="empty-state"><div class="ei">🌟</div><p>No hidden gems yet — be the first to add one!</p><button class="add-btn" onclick="openModal('gem')">+ Add a Hidden Gem</button></div>`;return}
+  g.innerHTML=gems.map(x=>`
+    <div class="gem-card">
+      <div class="gem-img">${picture(x.photo,x.cat)}</div>
+      <div class="gem-body">
+        <span class="gem-cat">${esc(x.cat)}</span>
+        <div class="gem-name">${esc(x.name)}</div>
+        <div class="gem-state">📍 ${x.state}</div>
+        <div class="gem-desc">${esc(x.desc)}</div>
+        ${x.maplink?`<a class="map-link-btn" href="${esc(mediaUrl(x.maplink,true))}" target="_blank" rel="noopener">🗺️ View on Google Maps</a>`:''}
+        <div class="gem-contrib">👤 ${esc(x.who)}</div>
+        ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="gem" data-id="${x.id}">🗑️ Delete</button>`:''}
+      </div>
+    </div>`).join('');
+}
+
+// ═══════ PARTNERS ═══════
+function renderPartners(){
+  const g=document.getElementById('partnersGrid');
+  if(!partners.length){g.innerHTML=`<div class="empty-state"><div class="ei">🤝</div><p>No travel partners yet — add your profile!</p><button class="add-btn" onclick="openModal('partner')">+ Add Your Profile</button></div>`;return}
+  g.innerHTML=partners.map(x=>`
+    <div class="partner-card">
+      <div class="partner-avatar">${esc(x.name[0])}</div>
+      <div class="partner-name">${esc(x.name)}</div>
+      <span class="partner-style">${esc(x.style)} Traveler</span>
+      <div class="partner-dest">📍 ${esc(x.dest)}</div>
+      <div class="partner-date">📅 ${fmtDate(x.date)}</div>
+      <div class="partner-bio">${esc(x.bio)}</div>
+      ${x.contact?`<div class="gem-contrib" style="margin-bottom:10px">📬 ${esc(x.contact)}</div>`:''}
+      <button class="connect-btn" data-partner-id="${esc(x.id)}">🤝 Connect</button>
+      ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="partner" data-id="${x.id}">🗑️ Delete</button>`:''}
+    </div>`).join('');
+}
+
+// ═══════ TRIPS ═══════
+function renderTrips(){
+  const g=document.getElementById('tripsGrid');
+  if(!trips.length){g.innerHTML=`<div class="empty-state"><div class="ei">🗺️</div><p>No trip plans yet — create the first one!</p><button class="add-btn" onclick="openModal('trip')">+ Create a Trip Plan</button></div>`;return}
+  g.innerHTML=trips.map(x=>`
+    <div class="trip-card">
+      <div class="trip-name">${esc(x.name)}</div>
+      <div class="trip-dest">📍 ${esc(x.dest)}</div>
+      <div class="trip-meta">
+        <div class="trip-meta-item">📅 ${fmtDate(x.start)} → ${fmtDate(x.end)}</div>
+        <div class="trip-meta-item">👥 ${esc(x.num)} Traveler${x.num>1?'s':''}</div>
+      </div>
+      <div class="trip-desc">${esc(x.desc)}</div>
+      ${x.maplink?`<a class="trip-map-link" href="${esc(mediaUrl(x.maplink,true))}" target="_blank" rel="noopener">🗺️ View Location on Map</a>`:''}
+      <div class="trip-contact-row">🧑 Organiser: <span>${esc(x.who)}</span>${x.phone?' &nbsp;📞 <span>'+esc(x.phone)+'</span>':''}${x.email?' &nbsp;✉️ <span>'+esc(x.email)+'</span>':''}</div>
+      <div class="trip-footer">
+        <span class="trip-open ${x.open}">${x.open==='yes'?'✅ Open to Partners':'🔒 Closed'}</span>
+        ${x.open==='yes'?`<div class="trip-actions">
+          <button class="interested-btn" onclick="toast('Interest noted! Contact the organiser above. 🎉')">✋ Interested</button>
+          <button class="contact-partner-btn" data-tripid="${x.id}">✉️ Contact as Partner</button>
+        </div>`:''}
+      </div>
+      ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="trip" data-id="${x.id}">🗑️ Delete</button>`:''}
+    </div>`).join('');
+}
+
+// ═══════ STORIES ═══════
+function renderStories(){
+  const g=document.getElementById('storiesGrid');
+  if(!stories.length){g.innerHTML=`<div class="empty-state"><div class="ei">📖</div><p>No stories yet — share your experience!</p><button class="add-btn" onclick="openModal('story')">+ Share Your Story</button></div>`;return}
+  g.innerHTML=stories.map(x=>`
+    <div class="story-card">
+      ${x.photo?`<div class="story-photo">${picture(x.photo,"Nature")}</div>`:''}
+      <div class="story-text">${esc(x.story)}</div>
+      ${x.tip?`<div class="story-tip">💡 Tip: ${esc(x.tip)}</div>`:''}
+      <div class="story-author">
+        <div class="story-avatar">${esc(x.name[0])}</div>
+        <div class="story-author-info"><strong>${esc(x.name)}</strong><span>📍 ${esc(x.place)}</span></div>
+      </div>
+      ${currentUser && x.uid===currentUser.uid?`<button class="del-btn" data-type="story" data-id="${x.id}">🗑️ Delete</button>`:''}
+    </div>`).join('');
+}
+
+// ═══════ DELETE ═══════
+const colMap={gem:'gems',partner:'partners',trip:'trips',story:'stories',spot:'spots'};
+const delMsg={gem:'🗑️ Gem deleted.',partner:'🗑️ Profile deleted.',trip:'🗑️ Trip deleted.',story:'🗑️ Story deleted.',spot:'🗑️ Spot deleted.'};
+async function del(type,id){
+  const col=colMap[type];if(!col)return;
+  try{await fsDel(col,id);toast(delMsg[type]);}
+  catch(err){toast('❌ Delete failed: '+err.message);}
+}
+
+// ═══════ SUBMITS ═══════
+async function submitGem(){
+  if(!req(['gm-name','gm-state','gm-cat','gm-desc','gm-who']))return;
+  const btn=document.getElementById('gemSubmitBtn');
+  btn.disabled=true;btn.textContent='⏳ Saving...';
+  try{
+    const file=pendingPhotos['gemPreview'];
+    const photo=file?await uploadToCloudinary(file,'gemUploadProgress'):'';
+    await fsAdd('gems',{name:v('gm-name'),state:v('gm-state'),cat:v('gm-cat'),desc:v('gm-desc'),photo,maplink:v('gm-maplink'),who:v('gm-who')});
+    closeModal('gem');delete pendingPhotos['gemPreview'];
+    reset(['gm-name','gm-state','gm-cat','gm-desc','gm-maplink','gm-who']);clearPreview('gemPreview','gm-photo-file');
+    toast('🌟 Hidden gem added!');setTimeout(()=>document.getElementById('gems').scrollIntoView({behavior:'smooth'}),300);
+  }catch(err){toast('❌ '+err.message);}
+  finally{btn.disabled=false;btn.textContent='🌟 Add Hidden Gem';}
+}
+
+async function submitPartner(){
+  if(!req(['pm-name','pm-style','pm-date','pm-dest','pm-bio','pm-contact']))return;
+  const btn=document.querySelector('#partnerModal .submit-btn');
+  btn.disabled=true;btn.textContent='⏳ Saving...';
+  try{
+    await fsAdd('partners',{name:v('pm-name'),style:v('pm-style'),date:v('pm-date'),dest:v('pm-dest'),bio:v('pm-bio'),contact:v('pm-contact')});
+    closeModal('partner');reset(['pm-name','pm-style','pm-date','pm-dest','pm-bio','pm-contact']);
+    toast('🤝 Profile added!');setTimeout(()=>document.getElementById('partners').scrollIntoView({behavior:'smooth'}),300);
+  }catch(err){toast('❌ '+err.message);}
+  finally{btn.disabled=false;btn.textContent='🤝 Add My Profile';}
+}
+
+async function submitTrip(){
+  if(!req(['tm-name','tm-dest','tm-start','tm-end','tm-num','tm-open','tm-desc','tm-who']))return;
+  const btn=document.querySelector('#tripModal .submit-btn');
+  btn.disabled=true;btn.textContent='⏳ Saving...';
+  try{
+    await fsAdd('trips',{name:v('tm-name'),dest:v('tm-dest'),start:v('tm-start'),end:v('tm-end'),num:v('tm-num'),open:v('tm-open'),desc:v('tm-desc'),maplink:v('tm-maplink'),who:v('tm-who'),phone:v('tm-phone'),email:v('tm-email')});
+    closeModal('trip');reset(['tm-name','tm-dest','tm-start','tm-end','tm-num','tm-open','tm-desc','tm-maplink','tm-who','tm-phone','tm-email']);
+    toast('🗺️ Trip plan created!');setTimeout(()=>document.getElementById('trips').scrollIntoView({behavior:'smooth'}),300);
+  }catch(err){toast('❌ '+err.message);}
+  finally{btn.disabled=false;btn.textContent='🗺️ Create Trip Plan';}
+}
+
+async function submitStory(){
+  if(!req(['sm-name','sm-place','sm-story']))return;
+  const btn=document.getElementById('storySubmitBtn');
+  btn.disabled=true;btn.textContent='⏳ Saving...';
+  try{
+    const file=pendingPhotos['storyPreview'];
+    const photo=file?await uploadToCloudinary(file,'storyUploadProgress'):'';
+    await fsAdd('stories',{name:v('sm-name'),place:v('sm-place'),story:v('sm-story'),tip:v('sm-tip'),photo});
+    closeModal('story');delete pendingPhotos['storyPreview'];
+    reset(['sm-name','sm-place','sm-story','sm-tip']);clearPreview('storyPreview','sm-photo-file');
+    toast('📸 Story shared!');setTimeout(()=>document.getElementById('stories').scrollIntoView({behavior:'smooth'}),300);
+  }catch(err){toast('❌ '+err.message);}
+  finally{btn.disabled=false;btn.textContent='📸 Share My Story';}
+}
+
+async function submitStateSpot(){
+  if(!req(['sg-state','sg-name','sg-cat','sg-loc','sg-desc','sg-who']))return;
+  const btn=document.getElementById('sgSubmitBtn');
+  btn.disabled=true;btn.textContent='⏳ Saving...';
+  try{
+    const file=pendingPhotos['sgPreview'];
+    const photo=file?await uploadToCloudinary(file,'sgUploadProgress'):'';
+    await fsAdd('spots',{state:v('sg-state'),name:v('sg-name'),cat:v('sg-cat'),loc:v('sg-loc'),desc:v('sg-desc'),travel:v('sg-travel'),photo,maplink:v('sg-maplink'),who:v('sg-who')});
+    closeModal('stateGem');delete pendingPhotos['sgPreview'];
+    reset(['sg-name','sg-cat','sg-loc','sg-desc','sg-travel','sg-maplink','sg-who']);clearPreview('sgPreview','sg-photo-file');
+    toast(`🌟 Spot added to ${v('sg-state')}!`);
+    if(currentStateName) renderModSpots();
+  }catch(err){toast('❌ '+err.message);}
+  finally{btn.disabled=false;btn.textContent='🌟 Add Tourist Spot';}
+}
+
+let contactTarget=null;
+function showContact(target){
+  contactTarget=target;
+  const info=byId('contactTripInfo');info.textContent='';
+  const title=document.createElement('h4');title.textContent=target.title;info.append(title);
+  for(const text of [target.place,target.name,target.details].filter(Boolean)){
+    const p=document.createElement('p');p.textContent=text;info.append(p);
+  }
+  byId('contactDraft').textContent='';
+  openModal('contactTrip');
+}
+function openContactTrip(id){
+  const trip=trips.find(x=>x.id===id);
+  if(trip)showContact({title:trip.name,place:trip.dest,name:trip.who,email:trip.email,phone:trip.phone,details:[trip.email,trip.phone].filter(Boolean).join(' · ')});
+}
+function openPartnerContact(id){
+  const person=partners.find(x=>x.id===id);if(!person)return;
+  showContact({title:person.name,place:person.dest,name:'',details:person.contact,email:person.contact,phone:person.contact});
+}
+function submitContactTrip(){
+  if(!contactTarget||!req(['ct-name','ct-contact','ct-msg']))return;
+  const {title,email,phone}=contactTarget;
+  const body=v('ct-msg')+'\n\n'+v('ct-name')+'\n'+v('ct-contact');
+  const draft=byId('contactDraft');draft.textContent='';
+  const emailOK=/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email||'');
+  const phoneOK=/^\+?[\d ()-]{7,20}$/.test(phone||'');
+  if(emailOK||phoneOK){
+    const a=document.createElement('a');a.className='add-btn';
+    a.textContent=emailOK?'Open email draft':'Open SMS draft';
+    a.href=emailOK?'mailto:'+encodeURIComponent(email)+'?subject='+encodeURIComponent('Oru Trip Pokam · '+title)+'&body='+encodeURIComponent(body)
+      :'sms:'+phone.replace(/[ ()-]/g,'')+'?body='+encodeURIComponent(body);
+    draft.append(a);a.focus();return;
+  }
+  const note=document.createElement('p');note.textContent=contactTarget.details?'Copy your introduction and use the contact details above.':'No email or phone was shared. You can copy this introduction.';
+  const copy=document.createElement('textarea');copy.readOnly=true;copy.value=body;copy.setAttribute('aria-label','Introduction to copy');
+  draft.append(note,copy);copy.focus();copy.select();
+}
+
+
+function catEmoji(c){return{Nature:'🌿',Heritage:'🏛️',Adventure:'⛰️',Food:'🍜',Offbeat:'🔮',Beach:'🏖️',Mountains:'🏔️',Temple:'🛕',Waterfall:'🌊'}[c]||'🌟'}
+function fmtDate(d){try{return new Date(d).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}catch{return d||''}}
+function v(id){const el=document.getElementById(id);return el?el.value.trim():''}
+function req(ids){let ok=true;ids.forEach(id=>{const el=document.getElementById(id);if(!el)return;el.classList.remove('err');if(!el.value.trim()){el.classList.add('err');ok=false}});return ok}
+function reset(ids){ids.forEach(id=>{const el=document.getElementById(id);if(el){el.value='';el.classList.remove('err')}})}
+function clearPreview(imgId,inputId){const img=document.getElementById(imgId);if(img){img.src='';img.style.display='none'}const inp=document.getElementById(inputId);if(inp)inp.value=''}
+
+// ═══════ MODALS ═══════
+let modalTrigger=null;
+function openModal(t){
+  const m=byId(t+'Modal');if(!m)return;
+  modalTrigger=document.activeElement;
+  if(t==='stateGem'){
+    byId('sg-state').value=currentStateName||'';
+    byId('sgTitle').textContent=currentStateName?'Add a tourist spot in '+ATLAS[currentStateName].display:'Add a tourist spot';
+  }
+  m.classList.add('open');m.removeAttribute('inert');
+  const focusable=m.querySelector('input:not([type=file]),textarea,button');focusable?.focus({preventScroll:true});
+}
+function closeModal(t){
+  const m=byId(t+'Modal');if(!m)return;
+  m.classList.remove('open');m.setAttribute('inert','');modalTrigger?.focus({preventScroll:true});
+}
+function openStateSpotModal(state){if(ATLAS[state])openStatePanel(state);openModal('stateGem')}
+document.querySelectorAll('.modal-overlay').forEach(m=>{
+  m.setAttribute('inert','');
+  m.addEventListener('click',e=>{if(e.target===m)closeModal(m.id.slice(0,-5))});
+});
+document.addEventListener('keydown',e=>{
+  const m=document.querySelector('.modal-overlay.open');
+  if(!m)return;
+  if(e.key==='Escape'){closeModal(m.id.slice(0,-5));return}
+  if(e.key!=='Tab')return;
+  const nodes=[...m.querySelectorAll('button,input,select,textarea,[href],[tabindex="0"]')].filter(n=>!n.disabled&&n.getClientRects().length);
+  const first=nodes[0],last=nodes[nodes.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}
+  if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}
+});
+
+
+document.addEventListener('click',function(e){
+  const connect=e.target.closest('[data-partner-id]');if(connect){openPartnerContact(connect.dataset.partnerId);return}
+  const delBtn=e.target.closest('.del-btn');
+  if(delBtn){del(delBtn.dataset.type,delBtn.dataset.id);return}
+  const cpBtn=e.target.closest('.contact-partner-btn');
+  if(cpBtn){openContactTrip(cpBtn.dataset.tripid);return}
+});
+
+// ═══════ FAB ═══════
+function toggleFab(){
+  const fab=document.getElementById('fabCluster');
+  const btn=document.getElementById('fabBtn');
+  fab.classList.toggle('open');btn.setAttribute('aria-expanded',String(fab.classList.contains('open')));
+  btn.textContent=fab.classList.contains('open')?'✕':'＋';
+}
+
+// ═══════ TOAST ═══════
+let toastTimer;
+function toast(msg){clearTimeout(toastTimer);const t=document.getElementById('otp-toast');t.textContent=msg;t.classList.add('show');toastTimer=setTimeout(()=>t.classList.remove('show'),3200)}
+
+// ═══════ NAVBAR ═══════
+const navbar=byId('navbar'),menu=byId('hamburger');
+function closeMenu(){navbar.classList.remove('menu-open');menu.setAttribute('aria-expanded','false')}
+menu.addEventListener('click',()=>{menu.setAttribute('aria-expanded',String(navbar.classList.toggle('menu-open')))});
+document.querySelector('.nav-links').addEventListener('click',closeMenu);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&navbar.classList.contains('menu-open')){closeMenu();menu.focus()}});
+const sections=[...document.querySelectorAll('section[id]')];
+let scrolling=false;
+function updateScroll(){
+  scrolling=false;navbar.classList.toggle('scrolled',scrollY>40);
+  if(!reduced.matches && scrollY<innerHeight*1.25){
+    byId('hero').style.setProperty('--film-scroll',Math.round(scrollY*.15)+'px');
+    byId('hero').style.setProperty('--ridge-scale',String(1+Math.min(.8,scrollY/1000)));
+  }
+  const divider=document.querySelector('.terrain-divider');const pos=divider.getBoundingClientRect().top/innerHeight;
+  if(!reduced.matches&&pos>=-.2&&pos<=1.2){divider.style.setProperty('--far',pos*9+'px');divider.style.setProperty('--near',pos*4+'px')}
+  let here='hero';sections.forEach(s=>{if(s.getBoundingClientRect().top<=110)here=s.id});
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.toggle('active',a.hash==='#'+here));
+}
+window.addEventListener('scroll',()=>{if(!scrolling){scrolling=true;requestAnimationFrame(updateScroll)}},{passive:true});
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('entered');revealObserver.unobserve(e.target)}}),{rootMargin:'0px 0px -10px',threshold:0});
+function observe(){document.querySelectorAll('.reveal:not(.entered)').forEach(el=>revealObserver.observe(el))}
+function animateCount(el,value){
+  cancelAnimationFrame(el._countFrame);const start=performance.now();
+  function step(now){const p=reduced.matches?1:Math.min(1,(now-start)/650);el.textContent=Math.round(value*(1-(1-p)**3)).toLocaleString('en-IN');if(p<1)el._countFrame=requestAnimationFrame(step)}
+  el._countFrame=requestAnimationFrame(step);
+}
+function initCounts(){
+  const obs=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){animateCount(e.target,Number(e.target.dataset.total));obs.unobserve(e.target)}});
+  document.querySelectorAll('[data-total]').forEach(el=>obs.observe(el));
+}
+
+
+function fillStateDDs(){
+  const dd=document.getElementById('gm-state');
+  STATES.forEach(s=>{const o=document.createElement('option');o.value=s.n;o.textContent=s.n;dd.appendChild(o)});
+}
+
+// ═══════ INIT ═══════
+Object.assign(window,{
+  showView,doLogin,doSignup,doForgot,logout,
+  openModal,closeModal,openStatePanel,closeStatePanel,openStateSpotModal,
+  openContactTrip,submitContactTrip,submitGem,submitPartner,submitTrip,
+  submitStory,submitStateSpot,previewPhoto,toast,
+  openModule,switchTab:openModule,filterModule,toggleLike,toggleSave,addComment,toggleFab
+});
+fillStateDDs();
+STATES.forEach(s=>byId('sg-state').add(new Option(ATLAS[s.n].display,s.n)));
+Object.assign(window,{loadMoreSpots});
+renderStates();observe();initCinema();initCatalog();initCounts();updateScroll();
+for(const feed of feeds){const g=byId(feed+'Grid');if(g)g.innerHTML='<div class="skeleton" aria-label="Loading community posts"></div>'}
+connectCloud().catch(()=>{});
+</script>
+</body>
+</html>
